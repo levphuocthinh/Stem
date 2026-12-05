@@ -15,7 +15,7 @@ const mime = {
 };
 const routes = [
   /^(?:index\.html|app\.js|guided-lessons\.js|(?:pptx|word)-player\.mjs|style\.css|catalog\.json|products\.json|slide-counts\.json)$/,
-  /^products\/(?:spike|scratch)-\d+-bai-\d+\.(?:jpg|png|webp)$/,
+  /^products\/[a-z0-9-]+\.(?:jpg|png|webp)$/,
   /^media\/[a-f0-9]{24}(?:-preview)?\.[a-z0-9]{1,12}$/,
   /^automate-it\/(?:index\.html|lesson(?:-data)?\.js|style\.css|assets\/[\w-]+\.[a-zA-Z0-9]+)$/,
   /^node_modules\/pdfjs-dist\/(?:legacy\/build\/pdf(?:\.worker)?\.mjs|(?:cmaps|standard_fonts|wasm)\/[\w.-]+)$/,
