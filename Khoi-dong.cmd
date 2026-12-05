@@ -1,4 +1,2 @@
 @echo off
-cd /d "%~dp0"
-node server.mjs
-pause
+call "%~dp0Khoi-dong-thu-vien.cmd"
