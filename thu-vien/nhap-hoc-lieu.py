@@ -38,14 +38,21 @@ def resource(path, base):
     dest = media / filename
     if not dest.exists() or dest.stat().st_size != path.stat().st_size or dest.stat().st_mtime_ns != path.stat().st_mtime_ns:
         shutil.copy2(path, dest)
-        (media / f'{asset_id}-preview.pdf').unlink(missing_ok=True)
+        for suffix in ('.pdf', '.jpg', '.mp4'):
+            (media / f'{asset_id}-preview{suffix}').unlink(missing_ok=True)
     label = TYPES.get(extension, 'Tệp gốc')
     kind = {'.pdf': 'pdf', '.mp4': 'video', '.mov': 'video', '.jpg': 'image',
             '.jpeg': 'image', '.png': 'image', '.webp': 'image'}.get(extension, 'file')
     preview = f'{asset_id}-preview.pdf'
-    return dict(name=path.name, folder=path.parent.relative_to(base).as_posix(),
-                url=f'media/{filename}', label=label, kind=kind,
-                preview=f'media/{preview}' if (media / preview).is_file() else None)
+    result = dict(name=path.name, folder=path.parent.relative_to(base).as_posix(),
+                  url=f'media/{filename}', label=label, kind=kind,
+                  preview=f'media/{preview}' if (media / preview).is_file() else None)
+    for suffix, browser_kind, browser_label in (('.jpg', 'image', 'Ảnh'), ('.mp4', 'video', 'Video')):
+        browser_preview = f'{asset_id}-preview{suffix}'
+        if (media / browser_preview).is_file():
+            result.update(browserPreview=f'media/{browser_preview}', kind=browser_kind, label=browser_label)
+            break
+    return result
 
 def files(folder):
     return ordered(p for p in folder.rglob('*') if p.is_file() and not p.name.startswith('~$'))

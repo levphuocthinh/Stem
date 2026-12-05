@@ -1497,8 +1497,9 @@
             "folder": "B2.DÒ LINE #2-ĐI THEO HÌNH TRÒN",
             "url": "media/4904ebe73f15a8c0999b85df.heic",
             "label": "Ảnh",
-            "kind": "file",
-            "preview": null
+            "kind": "image",
+            "preview": null,
+            "browserPreview": "media/4904ebe73f15a8c0999b85df-preview.jpg"
           },
           {
             "name": "DoLine_Tron_01.jpg",
@@ -1514,7 +1515,8 @@
             "url": "media/511bb3bdd01e94b35be4d1b3.mov",
             "label": "Video",
             "kind": "video",
-            "preview": null
+            "preview": null,
+            "browserPreview": "media/511bb3bdd01e94b35be4d1b3-preview.mp4"
           },
           {
             "name": "L5.B1.02_Dò line Basic 2.pptx.pdf",
@@ -1552,24 +1554,27 @@
             "folder": "B3.DÒ LINE #3-NGÃ RẼ",
             "url": "media/1dcfff62fd3de82f96f1ef7e.heif",
             "label": "Ảnh",
-            "kind": "file",
-            "preview": null
+            "kind": "image",
+            "preview": null,
+            "browserPreview": "media/1dcfff62fd3de82f96f1ef7e-preview.jpg"
           },
           {
             "name": "code2.1",
             "folder": "B3.DÒ LINE #3-NGÃ RẼ",
             "url": "media/415af5d95c6f324c2bd24174.1",
-            "label": "Tệp gốc",
-            "kind": "file",
-            "preview": null
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null,
+            "browserPreview": "media/415af5d95c6f324c2bd24174-preview.jpg"
           },
           {
             "name": "code2.2",
             "folder": "B3.DÒ LINE #3-NGÃ RẼ",
             "url": "media/296e42bfac3efa60e5e44a98.2",
-            "label": "Tệp gốc",
-            "kind": "file",
-            "preview": null
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null,
+            "browserPreview": "media/296e42bfac3efa60e5e44a98-preview.jpg"
           },
           {
             "name": "Do line 3.mp4",
@@ -1585,7 +1590,8 @@
             "url": "media/3e92c1966d10775239cd99a6.mov",
             "label": "Video",
             "kind": "video",
-            "preview": null
+            "preview": null,
+            "browserPreview": "media/3e92c1966d10775239cd99a6-preview.mp4"
           },
           {
             "name": "IMG_0149.MOV",
@@ -1593,7 +1599,8 @@
             "url": "media/8bfcea9e4d41da3025ec5b5b.mov",
             "label": "Video",
             "kind": "video",
-            "preview": null
+            "preview": null,
+            "browserPreview": "media/8bfcea9e4d41da3025ec5b5b-preview.mp4"
           },
           {
             "name": "L5.B1.03_Dò line Basic 3.pptx.pdf",

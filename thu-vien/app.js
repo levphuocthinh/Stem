@@ -241,10 +241,11 @@ let slideCounts = {};
 
 const presentationFile = file => file.kind === 'pdf' || file.preview || file.label === 'PowerPoint';
 const documentUrl = file => file.preview || file.url;
+const readableType = file => /\.docx$/i.test(file.url) ? 'word' : /\.txt$/i.test(file.url) ? 'text' : '';
 const isPrint = file => /(?:^|[._ -])print(?:[._ -]|$)/i.test(file.name);
 
 function sourceSection(file, name = file.name) {
-  const type = presentationFile(file) ? 'document' : file.kind;
+  const type = presentationFile(file) ? 'document' : readableType(file) || file.kind;
   return {type, name, file, count: type === 'document' ? slideCounts[documentUrl(file)] || 1 : 1};
 }
 
@@ -264,21 +265,25 @@ function buildSections(lesson) {
   const documents = lesson.resources.filter(presentationFile);
   const complete = documents.filter(file => !isPrint(file));
   const preferred = complete.length ? complete : documents;
-  preferred.forEach((file, index) => {
+  preferred.forEach(file => {
     const label = preferred.length === 1
       ? guided ? 'Bản trình chiếu gốc' : 'Nội dung bài học'
       : file.name.replace(/(?:\.pptx)?\.(?:pdf|pptx)$/i, '');
     result.push(sourceSection(file, label));
   });
+  for (const file of lesson.resources.filter(file => !presentationFile(file) && readableType(file))) {
+    result.push(sourceSection(file));
+  }
   for (const file of lesson.resources.filter(file => file.kind === 'video')) {
     result.push(sourceSection(file, 'Video · ' + file.name));
   }
   const product = productImage();
   if (product) {
     result.push(sourceSection({url: product, name: 'Sản phẩm hoàn thành', kind: 'image'}));
-  } else if (!preferred.length && !guided) {
-    for (const file of lesson.resources.filter(file => file.kind === 'image')) result.push(sourceSection(file));
   }
+  for (const file of lesson.resources.filter(file =>
+    file.kind === 'image' && (!preferred.length || file.browserPreview || /lập trình|lap trinh|program|code/i.test(file.name))
+  )) result.push(sourceSection(file));
   result.push({type: 'resources', name: 'Tài liệu gốc', count: 1});
   return result;
 }
@@ -378,6 +383,8 @@ function goToSlide(value, focus = false) {
       case 'automate': renderAutomate(section); break;
       case 'image':
       case 'video': renderMedia(section); break;
+      case 'word':
+      case 'text': renderReadable(section); break;
       case 'resources': renderResources(); break;
     }
   }
@@ -442,6 +449,8 @@ function showCover() {
 }
 function resetPlayer() {
   loadVersion++;
+  readableRequest?.abort();
+  readableRequest = null;
   renderVersion++;
   if (pdfTask) pdfTask.destroy().catch(() => {});
   pdfTask = null;
@@ -552,7 +561,7 @@ function renderMedia(section) {
   article.append(element('h1', section.name));
   if (type === 'image') {
     const image = element('img');
-    image.src = file.url;
+    image.src = file.browserPreview || file.url;
     image.alt = file.name;
     article.append(image);
   } else {
@@ -560,11 +569,72 @@ function renderMedia(section) {
     video.controls = true;
     video.playsInline = true;
     video.preload = 'metadata';
-    video.src = file.url;
+    video.src = file.browserPreview || file.url;
+    video.addEventListener('error', () => video.replaceWith(element('p', 'Trình duyệt không phát được video này. Bạn có thể tải video gốc bên dưới.')));
     article.append(video);
   }
-  article.append(action(type === 'video' ? 'Mở video trong tab riêng' : 'Mở ảnh gốc', file.url));
+  article.append(action(type === 'video' ? 'Tải video gốc' : 'Tải ảnh gốc', file.url, file.name));
   stage.append(article);
+}
+
+let readableRequest = null;
+
+function addDocumentVideo(container) {
+  for (const link of container.querySelectorAll('a[href]')) {
+    let url;
+    try { url = new URL(link.href); } catch { continue; }
+    const id = ['www.youtube.com', 'youtube.com'].includes(url.hostname) && url.pathname === '/watch'
+      ? url.searchParams.get('v')
+      : url.hostname === 'youtu.be' ? url.pathname.slice(1) : '';
+    if (url.protocol !== 'https:' || !id || !/^[\w-]{11}$/.test(id)) continue;
+    link.target = '_blank';
+    link.rel = 'noopener noreferrer';
+    const show = element('button', 'Xem video trong bài');
+    show.type = 'button';
+    show.onclick = () => {
+      const frame = element('iframe', '', 'guided-video');
+      frame.src = 'https://www.youtube-nocookie.com/embed/' + id;
+      frame.title = 'Video trong tài liệu';
+      frame.allowFullscreen = true;
+      frame.referrerPolicy = 'strict-origin-when-cross-origin';
+      show.replaceWith(frame);
+    };
+    const preview = element('div', '', 'word-video');
+    preview.append(show);
+    const paragraph = link.closest('p');
+    if (paragraph) paragraph.after(preview);
+    else container.append(preview);
+  }
+}
+
+async function renderReadable({file, type}) {
+  readableRequest?.abort();
+  const request = readableRequest = new AbortController();
+  const article = element('article', '', 'resource-slide readable-slide');
+  const body = element('div', '', 'readable-body');
+  body.append(element('p', 'Đang mở tài liệu…'));
+  article.append(element('p', file.label, 'eyebrow'), element('h1', file.name.replace(/\.(docx|txt)$/i, '')), body, action('Tải tệp gốc', file.url, file.name));
+  stage.append(article);
+  try {
+    if (type === 'word') {
+      const {readWord} = await import('./word-player.mjs');
+      const document = await readWord(file.url, request.signal);
+      if (!request.signal.aborted) {
+        body.replaceChildren(document.childNodes.length ? document : element('p', 'Tài liệu này không có nội dung để hiển thị.'));
+        addDocumentVideo(body);
+      }
+    } else {
+      const response = await fetch(file.url, {signal: request.signal});
+      if (!response.ok) throw new Error('Không tải được văn bản');
+      const contents = await response.text();
+      if (!request.signal.aborted) body.replaceChildren(element('pre', contents || 'Tài liệu trống.'));
+    }
+  } catch (error) {
+    if (!request.signal.aborted) {
+      body.replaceChildren(element('p', 'Tệp này không mở được trong trình duyệt. Bạn có thể tải tệp gốc bên dưới.'));
+      console.error(error);
+    }
+  }
 }
 
 function renderResources() {
@@ -574,11 +644,17 @@ function renderResources() {
   const files = element('div', '', 'resource-grid');
   for (const file of activeLesson.resources) {
     const printable = isPrint(file);
-    const link = action('', file.url, file.kind === 'file' || file.label === 'PowerPoint' ? file.name : undefined);
-    link.classList.add('resource-file');
-    link.append(element('span', [file.label, printable ? 'Bản in' : '', slideCounts[documentUrl(file)] ? slideCounts[documentUrl(file)] + ' trang' : ''].filter(Boolean).join(' · '), 'resource-type'));
-    link.append(element('strong', file.name));
-    files.append(link);
+    const card = element('div', '', 'resource-file');
+    card.append(element('span', [file.label, printable ? 'Bản in' : '', slideCounts[documentUrl(file)] ? slideCounts[documentUrl(file)] + ' trang' : ''].filter(Boolean).join(' · '), 'resource-type'), element('strong', file.name));
+    const index = sections.findIndex(section => section.file?.url === file.url);
+    if (index >= 0) {
+      const preview = element('button', 'Xem trong bài', 'resource-inline');
+      preview.type = 'button';
+      preview.onclick = () => goToSlide(offsetFor(index) + 1, true);
+      card.append(preview);
+    }
+    card.append(action('Tải tệp gốc', file.url, file.name));
+    files.append(card);
   }
   article.append(files);
   stage.append(article);
