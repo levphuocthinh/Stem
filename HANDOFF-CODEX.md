@@ -26,6 +26,13 @@ Thêm 5 slide hướng dẫn cho mỗi bài trong 8 bài SPIKE chưa có PDF ho�
 
 ## Phối hợp với các nhánh sau
 
+### 2026-12-05 · Kiểm tra Render và phát hành ảnh học liệu GG
+
+- Kiểm tra trên Render sau PR #1 (`b996040`): chọn G2 và G3, xác nhận mỗi nút điểm danh trỏ đúng Google Sheet và mở tab mới; **Tiếp tục chọn bài** mở SPIKE Level 2 và Level 3 tương ứng. Google Sheets trả HTTP 401 khi truy cập không xác thực. Chưa xác nhận quyền sửa bảng và không ghi dữ liệu điểm danh thử.
+- Tìm `phan loai theo mau` từ danh sách lớp G2 rồi mở Bài 12. Trình chiếu chuyển từ mục lập trình (slide 5/11) qua slide kiểm tra rồi quay lại, và bật được toàn màn hình. Tìm toàn thư viện bằng `can dien tu` trả đúng bài Cân điện tử.
+- Đọc bàn giao GG và review commit `36a11db`. Bổ sung 76 ảnh, nâng danh mục lên 142 mục có ảnh, mở tuyến tên ảnh chứa chữ thường, chữ số và gạch nối. Đã đối chiếu khóa với danh mục và kiểm tra mã HTTP, loại nội dung của 142/142 ảnh trên máy thử. Một số mục dùng ảnh giống nhau; lần kiểm tra này chưa đối chiếu trực quan từng ảnh với tài liệu nguồn.
+- Phát hành qua PR #2 theo ủy quyền của chủ dự án. Render đã phục vụ bản `ab97802`, danh mục ảnh khớp bản phát hành, 142/142 mục ảnh trả về thành công và `/healthz` trả `ok`.
+
 ### Ca tích hợp GG
 
 - Đã đọc `HANDOFF-GG.md` tại commit `1243f82` và review diff với `origin/main`. Commit GG có trong workspace; tại thời điểm tích hợp GitHub chưa có ref `origin/GG`.
