@@ -987,12 +987,20 @@ function renderGuidedSlide(slide, chapter) {
     video.preload = 'metadata';
     video.src = slide.video;
     video.setAttribute('aria-label', slide.credit || slide.title);
+    video.addEventListener('error', () =>
+      video.replaceWith(element('p', 'Trình duyệt không phát được video này. Bạn có thể mở tệp gốc bên dưới.'))
+    );
     article.append(video, action(slide.credit || 'Mở video gốc', slide.video));
   }
   if (slide.links) {
     const links = element('div', '', 'guided-links');
     for (const [label, href] of slide.links) {
-      links.append(action(label, href, href.endsWith('.llsp3') ? 'Broken-CNC.llsp3' : undefined));
+      const cleanHref = href.split('#')[0];
+      const matched = activeLesson?.resources.find(item => item.url === cleanHref);
+      const downloadName = /\.(llsp3|sb3)$/i.test(cleanHref)
+        ? (matched?.name || cleanHref.split('/').pop())
+        : undefined;
+      links.append(action(label, href, downloadName));
     }
     article.append(links);
   }
