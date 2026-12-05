@@ -41,6 +41,31 @@ Nhánh `GG` hoạt động độc lập song song với nhánh `CODEX` trên cù
 
 ---
 
+## 2B. Ca 2 · 2026-12-05 — Đồng bộ `CODEX` (`0880cca`) & Bổ sung tổng thể 76 ảnh sản phẩm
+
+### Đồng bộ nhánh đối tác
+- Đã chạy `git fetch origin --prune`, đọc mục **Ca tích hợp GG** trong [HANDOFF-CODEX.md](HANDOFF-CODEX.md), review diff commit `0880cca` (*làm mới `openLesson` khi đổi ngữ cảnh lớp `?lop=...` trên cùng một bài*) và gộp sạch vào nhánh `GG` (`1243f82..0880cca`).
+
+### Trích xuất & bổ sung ảnh sản phẩm theo chuẩn `CODEX`
+- **Nguyên tắc**: Chỉ trích xuất ảnh thật từ chính tệp học liệu gốc (`.pptx`, `.pdf`, ảnh gốc) của từng bài trong `thu-vien/media/`, tuyệt đối không sinh ảnh giả.
+- **Quy trình lọc & rà soát**:
+  - Tự động loại bỏ **42 mã băm ảnh template/logo lặp lại** (xuất hiện ở ≥ 3 tệp), ưu tiên ảnh sân khấu/mô hình thực tế ở slide 2–4 có tỷ lệ chuẩn, và rà soát trực quan toàn bộ ảnh mới qua 4 bảng đối chiếu (contact sheet).
+  - Đã đối chiếu và tách thủ công trường hợp trùng tệp ở Scratch Level 1: gán đúng ảnh sân khấu trò chơi Pong cho `scratch-1/bai-9` (*PONG GAME*) và ảnh mặt đồng hồ Scratch hoàn thiện từ `B10.DONGHO.pptx` cho `scratch-1/bai-10` (*DONGHO*).
+  - Chuẩn hóa 5 ảnh ví dụ `scratch-3` (`bai-7, 9, 10, 11, 13`) vào `thu-vien/products.json` để quản lý tập trung.
+- **Kết quả độ phủ ảnh toàn thư viện**: Tăng từ **66/155** lên **142/155** bài có ảnh thật (bổ sung **76 ảnh mới** vào `thu-vien/products/` và `thu-vien/products.json`):
+  - **LEGO SPIKE**: Bổ sung ảnh trang mục lục cho `spike-2/tai-lieu`, `spike-3/tai-lieu`, `spike-5/tai-lieu` (tất cả bài có học liệu của Level 2, 3, 5 đều có ảnh, trừ `spike-3/bai-8` chỉ có tệp Word chứa link YouTube).
+  - **Scratch Level 1–6**: Phủ gần như toàn bộ bài giảng (Scratch Level 1: 13/13, Level 2: 9/9, Level 3: 16/16, Level 4: 14/17, Level 5: 18/19, Level 6: 16/17).
+  - **Scratch Bootcamp**: 9/9 bài có ảnh sân khấu trò chơi thật.
+  - **Đề thi Tin học trẻ**: 7/7 mục (Năm 2021–2026 và Đề thi bảng D1) có hình minh họa đề thi thật.
+- **13 mục giữ nguyên ảnh biểu tượng mặc định (có căn cứ)**:
+  - **7 bài trống chưa có tệp học liệu**: `spike-5/bai-10` đến `spike-5/bai-16` (`resources: []`).
+  - **6 bài thuần văn bản không có hình riêng**: `spike-3/bai-8`, `scratch-4/bai-9`, `scratch-4/bai-11`, `scratch-4/bai-12`, `scratch-5/tài liệu chung`, `scratch-6/tài liệu chung`.
+- **Cập nhật server ([thu-vien/server.mjs](thu-vien/server.mjs))**:
+  - Mở rộng regex tuyến `products/` từ `/^products\/(?:spike|scratch)-\d+-bai-\d+\.(?:jpg|png|webp)$/` sang `/^products\/[a-z0-9-]+\.(?:jpg|png|webp)$/` để phục vụ an toàn các ảnh slugified của Bootcamp, Đề thi và Tài liệu chung (đã kiểm tra 142/142 đường dẫn trong `products.json` khớp route và tồn tại tệp thực tế).
+- **Kiểm tra trên trình duyệt**: Đã mở kiểm tra `http://localhost:8767/#scratch-2` (9/9 thẻ), `#scratch-bootcamp` (9/9 thẻ), `#scratch-de-thi` (7/7 thẻ) và trang bìa `#scratch-2/bai-12` — 0 lỗi 404, 0 lỗi ảnh hỏng, 0 lỗi console.
+
+---
+
 ## 3. Quy trình bàn giao ca chuẩn (Không đẩy thẳng lên `main`)
 
 Vì cả hai bên cùng làm việc trên một tài khoản GitHub nhưng ở hai nhánh riêng (`CODEX` và `GG`), mọi ca làm việc bắt buộc tuân thủ quy trình sau:
