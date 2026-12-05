@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#122123">
+<title>Automate it! • SPIKE Level 3</title>
+<link rel="stylesheet" href="style.css?v=3">
+<script src="lesson.js?v=3" defer></script>
+</head>
+<body>
+<header class="bar">
+<a class="brand" href="#slide-1"><span class="mark" aria-hidden="true">▦</span><span>SPIKE <small>LEVEL 3</small></span></a>
+<span class="bar-title">Bài 5 / Automate it!</span>
+<button id="fullscreen" type="button">Toàn màn hình</button>
+</header>
+<div class="layout">
+<aside aria-label="Mục lục">
+<div class="aside-title">Mục lục bài học</div>
+<nav id="chapters" aria-label="Các mục bài học"></nav>
+<p class="keys"><kbd>←</kbd> <kbd>→</kbd> Chuyển slide</p>
+</aside>
+<main id="presentation">
+<section id="slide" tabindex="-1" aria-label="Nội dung slide"></section>
+<footer class="controls">
+<button id="previous" type="button">Slide trước</button>
+<button id="exit-fullscreen" type="button" hidden>Thoát toàn màn hình</button>
+<label for="jump">Slide <select id="jump"></select></label>
+<button id="next" class="primary" type="button">Slide tiếp</button>
+<div class="track"><progress id="progress" aria-label="Vị trí trong bài học"></progress></div>
+</footer>
+</main>
+</div>
+<noscript>Cần bật JavaScript để chuyển slide.</noscript>
+</body>
+</html>

@@ -1,0 +1,4957 @@
+[
+  {
+    "id": "spike-2",
+    "track": "SPIKE",
+    "title": "Level 2",
+    "lessons": [
+      {
+        "id": "bai-1",
+        "title": "Bài 1 · Broken CNC",
+        "resources": [
+          {
+            "name": "L2.B1.01.Broken.png",
+            "folder": "BaiGiang/Bai 1 - Broken CNC",
+            "url": "media/4135bfb73495cbf997b7bd13.png",
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null
+          },
+          {
+            "name": "L2.B1.01_broken.llsp3",
+            "folder": "BaiGiang/Bai 1 - Broken CNC",
+            "url": "media/88241919a1c9a3f88544f212.llsp3",
+            "label": "Dự án SPIKE",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "L2.B1.01_broken.pptx.pdf",
+            "folder": "BaiGiang/Bai 1 - Broken CNC",
+            "url": "media/fe6aa2d5b9f144d78e322855.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          },
+          {
+            "name": "L2.B1.PRINT_Broken.pptx.pdf",
+            "folder": "BaiGiang/Bai 1 - Broken CNC",
+            "url": "media/07bd3dbc4062b7e6fc06a5c2.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-2",
+        "title": "Bài 2 · Track Your Packages",
+        "resources": [
+          {
+            "name": "L2.B2.PRINT_TrackYourPackages.pptx.pdf",
+            "folder": "BaiGiang/Bai 2 - Track Your Packages",
+            "url": "media/b4dcdfc33d0380f7a08441a7.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          },
+          {
+            "name": "L2.B2.TrackYourPackages.pptx.pdf",
+            "folder": "BaiGiang/Bai 2 - Track Your Packages",
+            "url": "media/2e32f7a0b9e1a2b4af1ed184.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-3",
+        "title": "Bài 3 · Keep It Safe",
+        "resources": [
+          {
+            "name": "keep-ti-safe-bi-pdf-book1of2.pdf",
+            "folder": "BaiGiang/Bai 3 - Keep It Safe",
+            "url": "media/dc276caa58d6396b4c898eab.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          },
+          {
+            "name": "keep-ti-safe-bi-pdf-book2of2.pdf",
+            "folder": "BaiGiang/Bai 3 - Keep It Safe",
+            "url": "media/61e5f28050283a3f72ebb211.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          },
+          {
+            "name": "program.JPG",
+            "folder": "BaiGiang/Bai 3 - Keep It Safe",
+            "url": "media/e8f650828e2673734755cc18.jpg",
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-4",
+        "title": "Bài 4 · Xe chạm tường Rhio",
+        "resources": [
+          {
+            "name": "L2.B11_PRINT.Going the Distance.pptx.pdf",
+            "folder": "BaiGiang/Bai 4 - Xe chạm tường Rhio",
+            "url": "media/7a3e7dd7a9797dc9ba141f5c.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          },
+          {
+            "name": "Lap trinh xe Rhio.png",
+            "folder": "BaiGiang/Bai 4 - Xe chạm tường Rhio",
+            "url": "media/3da9ee1298b6ad79c0da6c97.png",
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-5",
+        "title": "Bài 5 · Đếm vòng quay xe",
+        "resources": [
+          {
+            "name": "L2.B11_Đếm vòng quay xe.pptx",
+            "folder": "BaiGiang/Bai 5 - Đếm vòng quay xe",
+            "url": "media/4e791b1ecbcafc25c5371826.pptx",
+            "label": "PowerPoint",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "Lap trinh do vong quay.png",
+            "folder": "BaiGiang/Bai 5 - Đếm vòng quay xe",
+            "url": "media/204ba2bfa6a50b5486ff0f15.png",
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-6",
+        "title": "Bài 6 · Đá banh vào goal",
+        "resources": [
+          {
+            "name": "Goal1.mp4",
+            "folder": "BaiGiang/Bai 6 - Đá banh vào goal",
+            "url": "media/81760ab160c24cf432e7fd0c.mp4",
+            "label": "Video",
+            "kind": "video",
+            "preview": null
+          },
+          {
+            "name": "Goal2.jpg",
+            "folder": "BaiGiang/Bai 6 - Đá banh vào goal",
+            "url": "media/0c5233753fb8950fbb2f4d09.jpg",
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null
+          },
+          {
+            "name": "Goal3.jpg",
+            "folder": "BaiGiang/Bai 6 - Đá banh vào goal",
+            "url": "media/5e11eac0ec490b64ff51d4a4.jpg",
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-7",
+        "title": "Bài 7 · What is this_",
+        "resources": [
+          {
+            "name": "L2.B10.PRINT_What is this.pptx.pdf",
+            "folder": "BaiGiang/Bai 7 - What is this_",
+            "url": "media/6ab8377941ad7fe8411b1056.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          },
+          {
+            "name": "WhatIsThis1.jpg",
+            "folder": "BaiGiang/Bai 7 - What is this_",
+            "url": "media/dbccd8f39269bf829040d149.jpg",
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null
+          },
+          {
+            "name": "WhatIsThis2.mp4",
+            "folder": "BaiGiang/Bai 7 - What is this_",
+            "url": "media/b149791173baf50020a6d5e1.mp4",
+            "label": "Video",
+            "kind": "video",
+            "preview": null
+          },
+          {
+            "name": "WhatIsThis3.jpg",
+            "folder": "BaiGiang/Bai 7 - What is this_",
+            "url": "media/5773b572b4832601fdf77d10.jpg",
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-9",
+        "title": "Bài 9 · This Is Uphill",
+        "resources": [
+          {
+            "name": "Uphill1.jpg",
+            "folder": "BaiGiang/Bai 9 - This Is Uphill",
+            "url": "media/37f607947f31a887195ad7eb.jpg",
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null
+          },
+          {
+            "name": "Uphill2.jpg",
+            "folder": "BaiGiang/Bai 9 - This Is Uphill",
+            "url": "media/8fc96e323ead1064ee56e325.jpg",
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null
+          },
+          {
+            "name": "Uphill3.jpg",
+            "folder": "BaiGiang/Bai 9 - This Is Uphill",
+            "url": "media/0d2d1f3be62abb22d18e4fd5.jpg",
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null
+          },
+          {
+            "name": "Uphill4.jpg",
+            "folder": "BaiGiang/Bai 9 - This Is Uphill",
+            "url": "media/1b11cf1c0bb3a706eb373383.jpg",
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-10",
+        "title": "Bài 10 · MR - Đu xà đơn",
+        "resources": [
+          {
+            "name": "6634617760121.mp4",
+            "folder": "BaiGiang/Bai 10 - MR - Đu xà đơn/Hinh anh tham khao",
+            "url": "media/586f882487736e5e5fa67d95.mp4",
+            "label": "Video",
+            "kind": "video",
+            "preview": null
+          },
+          {
+            "name": "Cac banh rang.jpg",
+            "folder": "BaiGiang/Bai 10 - MR - Đu xà đơn/Hinh anh tham khao",
+            "url": "media/b893207472a9eefb4c938e09.jpg",
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null
+          },
+          {
+            "name": "L2.MR_Du xa don.pptx.pdf",
+            "folder": "BaiGiang/Bai 10 - MR - Đu xà đơn",
+            "url": "media/fb70c20ed60e4719183ffad7.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          },
+          {
+            "name": "LapTrinh.jpg",
+            "folder": "BaiGiang/Bai 10 - MR - Đu xà đơn",
+            "url": "media/3148178d05dc4a1bec0a6da7.jpg",
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null
+          },
+          {
+            "name": "Link bài học Đu xà đơn.docx",
+            "folder": "BaiGiang/Bai 10 - MR - Đu xà đơn",
+            "url": "media/6fbf7956047205fb51c9a7a7.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "Xa don hoan thien 1.jpg",
+            "folder": "BaiGiang/Bai 10 - MR - Đu xà đơn/Hinh anh tham khao",
+            "url": "media/89fd5b37e5a79315fd45ddbf.jpg",
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null
+          },
+          {
+            "name": "Xa don hoan thien 2.jpg",
+            "folder": "BaiGiang/Bai 10 - MR - Đu xà đơn/Hinh anh tham khao",
+            "url": "media/7add7873d8d9196fba92a640.jpg",
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null
+          },
+          {
+            "name": "Xa don hoan thien 3.jpg",
+            "folder": "BaiGiang/Bai 10 - MR - Đu xà đơn/Hinh anh tham khao",
+            "url": "media/37b19d6c32a5bc3e1125dfeb.jpg",
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null
+          },
+          {
+            "name": "Xa don hoan thien.jpg",
+            "folder": "BaiGiang/Bai 10 - MR - Đu xà đơn/Hinh anh tham khao",
+            "url": "media/a345cccbc8f06c1bb1c5aa8d.jpg",
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null
+          },
+          {
+            "name": "Xa Don va Khai Anh.jpg",
+            "folder": "BaiGiang/Bai 10 - MR - Đu xà đơn/Hinh anh tham khao",
+            "url": "media/beea1efc958e28e52c8bdade.jpg",
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-11",
+        "title": "Bài 11 · Weight lifting",
+        "resources": [
+          {
+            "name": "Ghi chú.docx",
+            "folder": "BaiGiang/Bai 11 - Weight lifting",
+            "url": "media/81df655357d0a0fdcf9d8287.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "L2.B11_Weightlifting Basic.pptx.pdf",
+            "folder": "BaiGiang/Bai 11 - Weight lifting",
+            "url": "media/e54cc6cfe22ddf3d28466d34.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          },
+          {
+            "name": "Lap trinh Tap ta.jpg",
+            "folder": "BaiGiang/Bai 11 - Weight lifting",
+            "url": "media/8949c35cbbc3004184f7dcc4.jpg",
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null
+          },
+          {
+            "name": "tap ta.jpg",
+            "folder": "BaiGiang/Bai 11 - Weight lifting",
+            "url": "media/e9b16be200773d705666a7ff.jpg",
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-12",
+        "title": "Bài 12 · MR - Lego Color Sorting Robot",
+        "resources": [
+          {
+            "name": "Bài mở rộng 1.docx",
+            "folder": "BaiGiang/Bai 12 - MR - Lego Color Sorting Robot",
+            "url": "media/73e64f141d79d2985807092c.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "Chia mau.jpg",
+            "folder": "BaiGiang/Bai 12 - MR - Lego Color Sorting Robot",
+            "url": "media/352f4028d9f98dac91375d52.jpg",
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null
+          },
+          {
+            "name": "Lap trinh chia mau.jpg",
+            "folder": "BaiGiang/Bai 12 - MR - Lego Color Sorting Robot",
+            "url": "media/af3964946d7e813a803b7997.jpg",
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-13",
+        "title": "Bài 13 · MR - Con dụ",
+        "resources": [
+          {
+            "name": "con du hoan thien.jpg",
+            "folder": "BaiGiang/Bai 13 - MR - Con dụ",
+            "url": "media/051854b4cb00a723628155d8.jpg",
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null
+          },
+          {
+            "name": "lap trinh.jpg",
+            "folder": "BaiGiang/Bai 13 - MR - Con dụ",
+            "url": "media/ac9d3f56c9d40fc69398be70.jpg",
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null
+          },
+          {
+            "name": "Link lắp ráp và lập trình.docx",
+            "folder": "BaiGiang/Bai 13 - MR - Con dụ",
+            "url": "media/6fe7d0078d47d6241f3b9765.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "san pham hoan thien.jpg",
+            "folder": "BaiGiang/Bai 13 - MR - Con dụ",
+            "url": "media/8ef3a686335037d7fff22dac.jpg",
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null
+          },
+          {
+            "name": "thi dau.jpg",
+            "folder": "BaiGiang/Bai 13 - MR - Con dụ",
+            "url": "media/2176c42e8521a7581ded0532.jpg",
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-14",
+        "title": "Bài 14 · MR - Xe cắp vật",
+        "resources": [
+          {
+            "name": "L2.B14_Xe Cap Vat.pptx.pdf",
+            "folder": "BaiGiang/Bai 14 - MR - Xe cắp vật",
+            "url": "media/b6bc4bc1a0aa62cc8acc1917.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          },
+          {
+            "name": "Untitled document.docx",
+            "folder": "BaiGiang/Bai 14 - MR - Xe cắp vật",
+            "url": "media/d3698a59f68fd66c5e188b96.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-15",
+        "title": "Bài 15 · MR - Xe nâng vật tại Kho hàng",
+        "resources": [
+          {
+            "name": "6747648386069.mp4",
+            "folder": "BaiGiang/Bai 15 - MR - Xe nâng vật tại Kho hàng",
+            "url": "media/a58a0b1833d758d9a450bed6.mp4",
+            "label": "Video",
+            "kind": "video",
+            "preview": null
+          },
+          {
+            "name": "6747648390772.mp4",
+            "folder": "BaiGiang/Bai 15 - MR - Xe nâng vật tại Kho hàng",
+            "url": "media/b5b73811d9dd000cdd80120b.mp4",
+            "label": "Video",
+            "kind": "video",
+            "preview": null
+          },
+          {
+            "name": "L2.B19.01_Xe Nâng Hàng.pptx.pdf",
+            "folder": "BaiGiang/Bai 15 - MR - Xe nâng vật tại Kho hàng",
+            "url": "media/f15fdd6ded5f98ef27a4e36d.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          },
+          {
+            "name": "xe1.jpg",
+            "folder": "BaiGiang/Bai 15 - MR - Xe nâng vật tại Kho hàng",
+            "url": "media/29fe512f4069f144f477885d.jpg",
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null
+          },
+          {
+            "name": "xe2.jpg",
+            "folder": "BaiGiang/Bai 15 - MR - Xe nâng vật tại Kho hàng",
+            "url": "media/19f9ac9894ba3b4ecc9845c9.jpg",
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null
+          },
+          {
+            "name": "xe3.jpg",
+            "folder": "BaiGiang/Bai 15 - MR - Xe nâng vật tại Kho hàng",
+            "url": "media/8eb32edd6f0e83f7c7610bdd.jpg",
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null
+          },
+          {
+            "name": "xe4.jpg",
+            "folder": "BaiGiang/Bai 15 - MR - Xe nâng vật tại Kho hàng",
+            "url": "media/7b62bf06ea7ba7ecd58a0160.jpg",
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null
+          },
+          {
+            "name": "xe5.jpg",
+            "folder": "BaiGiang/Bai 15 - MR - Xe nâng vật tại Kho hàng",
+            "url": "media/302cde339c500483c9721fd1.jpg",
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null
+          },
+          {
+            "name": "xe6.jpg",
+            "folder": "BaiGiang/Bai 15 - MR - Xe nâng vật tại Kho hàng",
+            "url": "media/6d3f078a07b63ddb36d176fa.jpg",
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null
+          },
+          {
+            "name": "Xe nâng vật 01.jpg",
+            "folder": "BaiGiang/Bai 15 - MR - Xe nâng vật tại Kho hàng",
+            "url": "media/accc193d6b49ec9ab826b200.jpg",
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-16",
+        "title": "Bài 16 · MR - Lego Spot Robot",
+        "resources": [
+          {
+            "name": "L2.B15_Spot Robot.pptx",
+            "folder": "BaiGiang/Bai 16 - MR - Lego Spot Robot",
+            "url": "media/13131a32d6136afbc3ce477f.pptx",
+            "label": "PowerPoint",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "Lap trinh.jpg",
+            "folder": "BaiGiang/Bai 16 - MR - Lego Spot Robot",
+            "url": "media/8262382dd66af7703872ceba.jpg",
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null
+          },
+          {
+            "name": "Link bai hoc.docx",
+            "folder": "BaiGiang/Bai 16 - MR - Lego Spot Robot",
+            "url": "media/c00b07fab87293d76f031d86.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "robotics dog 1.mp4",
+            "folder": "BaiGiang/Bai 16 - MR - Lego Spot Robot",
+            "url": "media/1a13ab21daabafe20eb32bf4.mp4",
+            "label": "Video",
+            "kind": "video",
+            "preview": null
+          },
+          {
+            "name": "robotics dog 2.mp4",
+            "folder": "BaiGiang/Bai 16 - MR - Lego Spot Robot",
+            "url": "media/56599ebc286320f554e8e08f.mp4",
+            "label": "Video",
+            "kind": "video",
+            "preview": null
+          },
+          {
+            "name": "robotics dog 3.jpg",
+            "folder": "BaiGiang/Bai 16 - MR - Lego Spot Robot",
+            "url": "media/5701016a1c249b0b0efe6907.jpg",
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null
+          },
+          {
+            "name": "robotics dog 4.jpg",
+            "folder": "BaiGiang/Bai 16 - MR - Lego Spot Robot",
+            "url": "media/0ebcbfe5086ed278cc19b98c.jpg",
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "tai-lieu",
+        "title": "Tài liệu của Level",
+        "resources": [
+          {
+            "name": "CHƯƠNG TRÌNH SPIKE LEVEL 2.pdf",
+            "folder": ".",
+            "url": "media/0eaa5e5b1f866a9b46719efa.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      }
+    ]
+  },
+  {
+    "id": "spike-3",
+    "track": "SPIKE",
+    "title": "Level 3",
+    "lessons": [
+      {
+        "id": "bai-1",
+        "title": "Bài 1 · Di chuyen vat",
+        "resources": [
+          {
+            "name": "1.jpg",
+            "folder": "Bai 1 - Di chuyen vat/Images",
+            "url": "media/4fc9e0e5c1384eaa1c5045fe.jpg",
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null
+          },
+          {
+            "name": "2.jpg",
+            "folder": "Bai 1 - Di chuyen vat/Images",
+            "url": "media/13e307a7c439a8bd367138a8.jpg",
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null
+          },
+          {
+            "name": "3.jpg",
+            "folder": "Bai 1 - Di chuyen vat/Images",
+            "url": "media/cc52aa0628ccdf1efa1c1db3.jpg",
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null
+          },
+          {
+            "name": "6657123754795.mp4",
+            "folder": "Bai 1 - Di chuyen vat/Images",
+            "url": "media/98f110c9346ba67d1144702d.mp4",
+            "label": "Video",
+            "kind": "video",
+            "preview": null
+          },
+          {
+            "name": "6657123754796.mp4",
+            "folder": "Bai 1 - Di chuyen vat/Images",
+            "url": "media/b9c861ff64c4cb8637f07b38.mp4",
+            "label": "Video",
+            "kind": "video",
+            "preview": null
+          },
+          {
+            "name": "6657123754799.mp4",
+            "folder": "Bai 1 - Di chuyen vat/Images",
+            "url": "media/2e627378e33ea64cac0c401b.mp4",
+            "label": "Video",
+            "kind": "video",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-2",
+        "title": "Bài 2 · Rolling",
+        "resources": [
+          {
+            "name": "6773325774648.mp4",
+            "folder": "Bai 2 - Rolling/Images",
+            "url": "media/6fa061f56d11deabb0a41b77.mp4",
+            "label": "Video",
+            "kind": "video",
+            "preview": null
+          },
+          {
+            "name": "6773325784100.mp4",
+            "folder": "Bai 2 - Rolling/Images",
+            "url": "media/de32315b0fa3d9f3d4510643.mp4",
+            "label": "Video",
+            "kind": "video",
+            "preview": null
+          },
+          {
+            "name": "6773325790208.mp4",
+            "folder": "Bai 2 - Rolling/Images",
+            "url": "media/de4c938ffb32659aa58793fd.mp4",
+            "label": "Video",
+            "kind": "video",
+            "preview": null
+          },
+          {
+            "name": "6773325794654.mp4",
+            "folder": "Bai 2 - Rolling/Images",
+            "url": "media/c442aa5e03401ee9f3a21982.mp4",
+            "label": "Video",
+            "kind": "video",
+            "preview": null
+          },
+          {
+            "name": "L3.B2.01_Rolling.pptx.pdf",
+            "folder": "Bai 2 - Rolling",
+            "url": "media/97e0627c677adc56cbcab4da.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          },
+          {
+            "name": "Rowing.llsp3",
+            "folder": "Bai 2 - Rolling",
+            "url": "media/2916764e1e0a8adffcb6ad72.llsp3",
+            "label": "Dự án SPIKE",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "z6773325733305_85037bd2994d2fcf61e4cbd78da6341b.jpg",
+            "folder": "Bai 2 - Rolling/Images",
+            "url": "media/a199d5ef6eb672437a4949e8.jpg",
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null
+          },
+          {
+            "name": "z6773325736767_3cfee81818f60ae56bb88ca4a492e73b.jpg",
+            "folder": "Bai 2 - Rolling/Images",
+            "url": "media/66ae42f2d8169925263ec2ae.jpg",
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null
+          },
+          {
+            "name": "z6773325737053_9e2ade14dce8cbe2e7945a5b368b25be.jpg",
+            "folder": "Bai 2 - Rolling/Images",
+            "url": "media/029c2fe1e07d6a8e05b44c35.jpg",
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null
+          },
+          {
+            "name": "z6773325747199_420266c0e8ec94e7360f4c3acb82dd95.jpg",
+            "folder": "Bai 2 - Rolling/Images",
+            "url": "media/42107050857aa8866689b12a.jpg",
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null
+          },
+          {
+            "name": "z6773325751155_bc8d790f872ecdf4e52722f05ea670a2.jpg",
+            "folder": "Bai 2 - Rolling/Images",
+            "url": "media/e5473fc474e4c1b2bb55f131.jpg",
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null
+          },
+          {
+            "name": "z6773325764595_4ca2547bd370aacd824be95f3a186d08.jpg",
+            "folder": "Bai 2 - Rolling/Images",
+            "url": "media/2587c40115906b4e4eada62f.jpg",
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null
+          },
+          {
+            "name": "z6773325764851_21863f2064e862b57daf3c883f9d4a85.jpg",
+            "folder": "Bai 2 - Rolling/Images",
+            "url": "media/5f25957477ad6541cc5417da.jpg",
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-3",
+        "title": "Bài 3 · Basket Ball",
+        "resources": [
+          {
+            "name": "Basketball.mp4",
+            "folder": "Bai 3 - Basket Ball",
+            "url": "media/fe132c3cf301a07c7ad52502.mp4",
+            "label": "Video",
+            "kind": "video",
+            "preview": null
+          },
+          {
+            "name": "L3.B3.01_BaskeBall.pptx.pdf",
+            "folder": "Bai 3 - Basket Ball",
+            "url": "media/8423e42063f89ec0e6523ba7.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          },
+          {
+            "name": "program.png",
+            "folder": "Bai 3 - Basket Ball",
+            "url": "media/d65693410cab40b53895c58e.png",
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-4",
+        "title": "Bài 4 · Keep it really safe!",
+        "resources": [
+          {
+            "name": "keep-it-really-safe-bi-pdf-book1of2.pdf",
+            "folder": "Bai 4 - Keep it really safe!",
+            "url": "media/1923cbc6a233b42713ed7eea.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          },
+          {
+            "name": "keep-it-really-safe-bi-pdf-book2of2.pdf",
+            "folder": "Bai 4 - Keep it really safe!",
+            "url": "media/c4b60963b830288900c34cf1.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          },
+          {
+            "name": "L3.B4_Keep-It-Really-Safe.pptx.pdf",
+            "folder": "Bai 4 - Keep it really safe!",
+            "url": "media/0d088df9adac78fb1b342237.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          },
+          {
+            "name": "program 1.JPG",
+            "folder": "Bai 4 - Keep it really safe!",
+            "url": "media/4f62bbfe5b880853d24b5110.jpg",
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null
+          },
+          {
+            "name": "program 2.JPG",
+            "folder": "Bai 4 - Keep it really safe!",
+            "url": "media/8164341a0ca7f9bb9ce04168.jpg",
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null
+          },
+          {
+            "name": "program 3.JPG",
+            "folder": "Bai 4 - Keep it really safe!",
+            "url": "media/8b5f23902dc1caa1368f0c8e.jpg",
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-5",
+        "title": "Bài 5 · Automate it!",
+        "resources": [
+          {
+            "name": "Automate it!  .llsp3",
+            "folder": "Bai 5 - Automate it!",
+            "url": "media/b54f8ec695eb1ceed74c8871.llsp3",
+            "label": "Dự án SPIKE",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "automate-it-bi-pdf-book1of3.pdf",
+            "folder": "Bai 5 - Automate it!",
+            "url": "media/d779f17de93c5da8a889d080.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          },
+          {
+            "name": "automate-it-bi-pdf-book2of3.pdf",
+            "folder": "Bai 5 - Automate it!",
+            "url": "media/d62869138069a834c90f2b57.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          },
+          {
+            "name": "automate-it-bi-pdf-book3of3.pdf",
+            "folder": "Bai 5 - Automate it!",
+            "url": "media/359eae6b0d32d008609ac356.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          },
+          {
+            "name": "automatic it.mp4",
+            "folder": "Bai 5 - Automate it!",
+            "url": "media/61ab9b79a85039bc7b524eef.mp4",
+            "label": "Video",
+            "kind": "video",
+            "preview": null
+          },
+          {
+            "name": "lesson-header.png",
+            "folder": "Bai 5 - Automate it!",
+            "url": "media/6a1c3a5e88976bcf50cd77cf.png",
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null
+          },
+          {
+            "name": "program.png",
+            "folder": "Bai 5 - Automate it!",
+            "url": "media/38231f5b9f9321480003bf4c.png",
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null
+          },
+          {
+            "name": "program_automate_it.JPG",
+            "folder": "Bai 5 - Automate it!",
+            "url": "media/45909cea72c0e95f51556649.jpg",
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null
+          }
+        ],
+        "legacy": true
+      },
+      {
+        "id": "bai-6",
+        "title": "Bài 6 · MR - Can dien tu",
+        "resources": [
+          {
+            "name": "Can dien tu - Lap trinh.jpg",
+            "folder": "Bai 6 - MR - Can dien tu",
+            "url": "media/0825909af64b8706cbca13a1.jpg",
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null
+          },
+          {
+            "name": "Can dien tu.mp4",
+            "folder": "Bai 6 - MR - Can dien tu",
+            "url": "media/3827b963e5a7a99f715550a1.mp4",
+            "label": "Video",
+            "kind": "video",
+            "preview": null
+          },
+          {
+            "name": "Link bài học.docx",
+            "folder": "Bai 6 - MR - Can dien tu",
+            "url": "media/a8bebf01b85295aa660f1de9.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-7",
+        "title": "Bài 7 · Đo gió",
+        "resources": [
+          {
+            "name": "L3.B7_Đo gió.pptx.pdf",
+            "folder": "Bai 7 - Đo gió",
+            "url": "media/19d65687450aa42bca35e661.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-8",
+        "title": "Bài 8 · MR - Brain Game",
+        "resources": [
+          {
+            "name": "Link huong dan.docx",
+            "folder": "Bai 8 - MR - Brain Game",
+            "url": "media/5271b1738aa6057bfe7ab7b9.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-9",
+        "title": "Bài 9 · MR - Khoan tay",
+        "resources": [
+          {
+            "name": "Khoan tay - Lap trinh.jpg",
+            "folder": "Bai 9 - MR - Khoan tay",
+            "url": "media/77a22ec4d5a50f798e2e8a17.jpg",
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null
+          },
+          {
+            "name": "Khoan tay.mp4",
+            "folder": "Bai 9 - MR - Khoan tay",
+            "url": "media/acb140a4aa652f5a1a543e0e.mp4",
+            "label": "Video",
+            "kind": "video",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-10",
+        "title": "Bài 10 · Đo lượng mưa",
+        "resources": [
+          {
+            "name": "L1.B10_Đo lượng mưa.pptx.pdf",
+            "folder": "Bai 10 - Đo lượng mưa",
+            "url": "media/6afc1580c821a77ccbd935c7.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-11",
+        "title": "Bài 11 · MR - Đàn Guitar",
+        "resources": [
+          {
+            "name": "1.jpg",
+            "folder": "Bai 11 - MR - Đàn Guitar",
+            "url": "media/529f50ecda5c57fd4d77058f.jpg",
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null
+          },
+          {
+            "name": "2.jpg",
+            "folder": "Bai 11 - MR - Đàn Guitar",
+            "url": "media/3630ed6bcf321b27d8715e61.jpg",
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null
+          },
+          {
+            "name": "Dan guitar.jpg",
+            "folder": "Bai 11 - MR - Đàn Guitar",
+            "url": "media/5c3117c8f30cc994c45d16d9.jpg",
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null
+          },
+          {
+            "name": "L3.B11_Đàn Guitar.pptx.pdf",
+            "folder": "Bai 11 - MR - Đàn Guitar",
+            "url": "media/18d0df8a11cd4ac83921dd26.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          },
+          {
+            "name": "Lap trinh Guitar tham khao.png",
+            "folder": "Bai 11 - MR - Đàn Guitar",
+            "url": "media/161d3f6c8da5e755740ba4de.png",
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null
+          },
+          {
+            "name": "Link bài học.docx",
+            "folder": "Bai 11 - MR - Đàn Guitar",
+            "url": "media/932ea2f8832b11f250ce6617.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "Tham khao them Guitar.llsp3",
+            "folder": "Bai 11 - MR - Đàn Guitar",
+            "url": "media/981637d2f48617bb5221ca1d.llsp3",
+            "label": "Dự án SPIKE",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "video1.mp4",
+            "folder": "Bai 11 - MR - Đàn Guitar",
+            "url": "media/761ccc63ad46f5448afd8bd6.mp4",
+            "label": "Video",
+            "kind": "video",
+            "preview": null
+          },
+          {
+            "name": "Đàn GUITAR.llsp3",
+            "folder": "Bai 11 - MR - Đàn Guitar",
+            "url": "media/c60a5047b26e4b2641c1824c.llsp3",
+            "label": "Dự án SPIKE",
+            "kind": "file",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-12",
+        "title": "Bài 12 · MR - Brick Sorting Robot",
+        "resources": [
+          {
+            "name": "Bai 12 - MR - Brick Sorting Robot.pptx.pdf",
+            "folder": "Bai 12 - MR - Brick Sorting Robot",
+            "url": "media/8e30cefd17301eacd4b3e9fa.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          },
+          {
+            "name": "Link bài học.docx",
+            "folder": "Bai 12 - MR - Brick Sorting Robot",
+            "url": "media/489f4597942d0b9d86a7210b.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-13",
+        "title": "Bài 13 · MR - Xe cat co",
+        "resources": [
+          {
+            "name": "L3.B13_Xe cat co.pptx.pdf",
+            "folder": "Bai 13 - MR - Xe cat co",
+            "url": "media/d4ea7e3fc53f24c683cb8d76.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          },
+          {
+            "name": "Link bài học.docx",
+            "folder": "Bai 13 - MR - Xe cat co",
+            "url": "media/251e38208cd03809686cb2bb.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-14",
+        "title": "Bài 14 · MR - Xe chay dia hinh",
+        "resources": [
+          {
+            "name": "1.jpg",
+            "folder": "Bai 14 - MR - Xe chay dia hinh/Images",
+            "url": "media/3e6b7b5af73ec520748615b2.jpg",
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null
+          },
+          {
+            "name": "2.jpg",
+            "folder": "Bai 14 - MR - Xe chay dia hinh/Images",
+            "url": "media/944afd04fed931a98a88e570.jpg",
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null
+          },
+          {
+            "name": "3.jpg",
+            "folder": "Bai 14 - MR - Xe chay dia hinh/Images",
+            "url": "media/247e1ad5f2351f872c87c774.jpg",
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null
+          },
+          {
+            "name": "4.jpg",
+            "folder": "Bai 14 - MR - Xe chay dia hinh/Images",
+            "url": "media/c216b40a162f9f20e69ac68c.jpg",
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null
+          },
+          {
+            "name": "5.jpg",
+            "folder": "Bai 14 - MR - Xe chay dia hinh/Images",
+            "url": "media/3912cc3de7b1a0c590a99f08.jpg",
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null
+          },
+          {
+            "name": "6.jpg",
+            "folder": "Bai 14 - MR - Xe chay dia hinh/Images",
+            "url": "media/a7d859b286bf49c7bbe478aa.jpg",
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null
+          },
+          {
+            "name": "7.jpg",
+            "folder": "Bai 14 - MR - Xe chay dia hinh/Images",
+            "url": "media/476bd383e3a38ec4709585eb.jpg",
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null
+          },
+          {
+            "name": "8.jpg",
+            "folder": "Bai 14 - MR - Xe chay dia hinh/Images",
+            "url": "media/90adf534bfa65b3aba20429a.jpg",
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null
+          },
+          {
+            "name": "9.jpg",
+            "folder": "Bai 14 - MR - Xe chay dia hinh/Images",
+            "url": "media/b968df407f1305e793a6b411.jpg",
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null
+          },
+          {
+            "name": "L3.B14_Xe chay dia hinh.pptx.pdf",
+            "folder": "Bai 14 - MR - Xe chay dia hinh",
+            "url": "media/36244ee1993c895614f2cf52.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          },
+          {
+            "name": "Link bai hoc.docx",
+            "folder": "Bai 14 - MR - Xe chay dia hinh",
+            "url": "media/54456f84467deb37daa42bc3.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "Xe vươt địa hình.llsp3",
+            "folder": "Bai 14 - MR - Xe chay dia hinh",
+            "url": "media/3d5da9264c34490aa5d471f9.llsp3",
+            "label": "Dự án SPIKE",
+            "kind": "file",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-15",
+        "title": "Bài 15 · MR - Domino",
+        "resources": [
+          {
+            "name": "domino1.jpg",
+            "folder": "Bai 15 - MR - Domino/Images",
+            "url": "media/86dd768d2c80a0f40344231e.jpg",
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null
+          },
+          {
+            "name": "domino2.jpg",
+            "folder": "Bai 15 - MR - Domino/Images",
+            "url": "media/b615d7a2cd523a18bd9aa216.jpg",
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null
+          },
+          {
+            "name": "domino3.jpg",
+            "folder": "Bai 15 - MR - Domino/Images",
+            "url": "media/710dd2c800052ae3adbf0166.jpg",
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null
+          },
+          {
+            "name": "L3.B15_Domino.pptx.pdf",
+            "folder": "Bai 15 - MR - Domino",
+            "url": "media/ad004d36b98d15b09a25eb51.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          },
+          {
+            "name": "Link bài học.docx",
+            "folder": "Bai 15 - MR - Domino",
+            "url": "media/15003b0bd6947ec5f43aad7c.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-16",
+        "title": "Bài 16 · MR - Máy bắn cung tên",
+        "resources": [
+          {
+            "name": "L3.B16_May ban cung ten.pptx.pdf",
+            "folder": "Bai 16 - MR - Máy bắn cung tên",
+            "url": "media/dfff9be1edd17a448ef21128.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          },
+          {
+            "name": "Link bài học.docx",
+            "folder": "Bai 16 - MR - Máy bắn cung tên",
+            "url": "media/3d1be3952cece833bfd957d2.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "tai-lieu",
+        "title": "Tài liệu của Level",
+        "resources": [
+          {
+            "name": "BẢNG CHƯƠNG TRÌNH SPIKE LEVEL 3.pdf",
+            "folder": ".",
+            "url": "media/c75ed8c1ed5c8a744a881dc2.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      }
+    ]
+  },
+  {
+    "id": "spike-5",
+    "track": "SPIKE",
+    "title": "Level 5",
+    "lessons": [
+      {
+        "id": "bai-1",
+        "title": "Bài 1 · DÒ LINE #1-ĐI THẲNG",
+        "resources": [
+          {
+            "name": "2.mp4",
+            "folder": "B1.DÒ LINE #1-ĐI THẲNG",
+            "url": "media/05f6cbbcf5121d75839fd57d.mp4",
+            "label": "Video",
+            "kind": "video",
+            "preview": null
+          },
+          {
+            "name": "03c_RCJV-Rescue-Workshop_Spike-scratch.pdf",
+            "folder": "B1.DÒ LINE #1-ĐI THẲNG",
+            "url": "media/3f04d42b92ea0879248d5d2e.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          },
+          {
+            "name": "L5.B1.01_Dò line Basic 1.pptx.pdf",
+            "folder": "B1.DÒ LINE #1-ĐI THẲNG",
+            "url": "media/ea41d2100c40401cdafdafd3.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          },
+          {
+            "name": "Line Following 1.llsp3",
+            "folder": "B1.DÒ LINE #1-ĐI THẲNG",
+            "url": "media/c0f3c7c5a5aebc0843409416.llsp3",
+            "label": "Dự án SPIKE",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "Line Following.llsp3",
+            "folder": "B1.DÒ LINE #1-ĐI THẲNG",
+            "url": "media/19d9ba97e660bb8c833659af.llsp3",
+            "label": "Dự án SPIKE",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "Line_detect_1.png",
+            "folder": "B1.DÒ LINE #1-ĐI THẲNG",
+            "url": "media/f168515a4f8de3383624f524.png",
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null
+          },
+          {
+            "name": "Nhiều level cho Dò line.docx",
+            "folder": "B1.DÒ LINE #1-ĐI THẲNG",
+            "url": "media/b14ec38e536d58c982f9042c.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "saban1-video.mp4",
+            "folder": "B1.DÒ LINE #1-ĐI THẲNG",
+            "url": "media/6c8698cbcaf5788fff333058.mp4",
+            "label": "Video",
+            "kind": "video",
+            "preview": null
+          },
+          {
+            "name": "Saban1.jpg",
+            "folder": "B1.DÒ LINE #1-ĐI THẲNG",
+            "url": "media/e20f6e23dcd90188b96f843d.jpg",
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null
+          },
+          {
+            "name": "saban2-video.mp4",
+            "folder": "B1.DÒ LINE #1-ĐI THẲNG",
+            "url": "media/def9b75dc1c49e63c91ae310.mp4",
+            "label": "Video",
+            "kind": "video",
+            "preview": null
+          },
+          {
+            "name": "Saban2.jpg",
+            "folder": "B1.DÒ LINE #1-ĐI THẲNG",
+            "url": "media/e30acb123e6fa32188c0948a.jpg",
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-2",
+        "title": "Bài 2 · DÒ LINE #2-ĐI THEO HÌNH TRÒN",
+        "resources": [
+          {
+            "name": "Code dò hình tròn.HEIC",
+            "folder": "B2.DÒ LINE #2-ĐI THEO HÌNH TRÒN",
+            "url": "media/4904ebe73f15a8c0999b85df.heic",
+            "label": "Ảnh",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "DoLine_Tron_01.jpg",
+            "folder": "B2.DÒ LINE #2-ĐI THEO HÌNH TRÒN",
+            "url": "media/233f351860c4ec9f642b17fb.jpg",
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null
+          },
+          {
+            "name": "IMG_0142.MOV",
+            "folder": "B2.DÒ LINE #2-ĐI THEO HÌNH TRÒN",
+            "url": "media/511bb3bdd01e94b35be4d1b3.mov",
+            "label": "Video",
+            "kind": "video",
+            "preview": null
+          },
+          {
+            "name": "L5.B1.02_Dò line Basic 2.pptx.pdf",
+            "folder": "B2.DÒ LINE #2-ĐI THEO HÌNH TRÒN",
+            "url": "media/11a0bc7a8b568575f3759dde.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          },
+          {
+            "name": "Line Following for All.llsp3",
+            "folder": "B2.DÒ LINE #2-ĐI THEO HÌNH TRÒN",
+            "url": "media/0ae5c8ec1be92db1968ecb4b.llsp3",
+            "label": "Dự án SPIKE",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "Rap vao duong chay va thuc hien do line.mp4",
+            "folder": "B2.DÒ LINE #2-ĐI THEO HÌNH TRÒN",
+            "url": "media/0badb163f033db129352bdbd.mp4",
+            "label": "Video",
+            "kind": "video",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-3",
+        "title": "Bài 3 · DÒ LINE #3-NGÃ RẼ",
+        "resources": [
+          {
+            "name": "Code1.heif",
+            "folder": "B3.DÒ LINE #3-NGÃ RẼ",
+            "url": "media/1dcfff62fd3de82f96f1ef7e.heif",
+            "label": "Ảnh",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "code2.1",
+            "folder": "B3.DÒ LINE #3-NGÃ RẼ",
+            "url": "media/415af5d95c6f324c2bd24174.1",
+            "label": "Tệp gốc",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "code2.2",
+            "folder": "B3.DÒ LINE #3-NGÃ RẼ",
+            "url": "media/296e42bfac3efa60e5e44a98.2",
+            "label": "Tệp gốc",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "Do line 3.mp4",
+            "folder": "B3.DÒ LINE #3-NGÃ RẼ",
+            "url": "media/6bbcdafa6882128b98fa7d89.mp4",
+            "label": "Video",
+            "kind": "video",
+            "preview": null
+          },
+          {
+            "name": "IMG_0147.MOV",
+            "folder": "B3.DÒ LINE #3-NGÃ RẼ",
+            "url": "media/3e92c1966d10775239cd99a6.mov",
+            "label": "Video",
+            "kind": "video",
+            "preview": null
+          },
+          {
+            "name": "IMG_0149.MOV",
+            "folder": "B3.DÒ LINE #3-NGÃ RẼ",
+            "url": "media/8bfcea9e4d41da3025ec5b5b.mov",
+            "label": "Video",
+            "kind": "video",
+            "preview": null
+          },
+          {
+            "name": "L5.B1.03_Dò line Basic 3.pptx.pdf",
+            "folder": "B3.DÒ LINE #3-NGÃ RẼ",
+            "url": "media/e2fd1585cc45bf5326227d1a.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-4",
+        "title": "Bài 4 · DÒ LINE #4-ĐẨY VẬT",
+        "resources": [
+          {
+            "name": "L5.B1.04_Line Control 4.pptx.pdf",
+            "folder": "B4.DÒ LINE #4-ĐẨY VẬT",
+            "url": "media/30bf1ed3fee7c7eafbf48ea1.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-5",
+        "title": "Bài 5 · DÒ LINE #5-VẠCH KHÔNG LIỀN",
+        "resources": [
+          {
+            "name": "L5.B1.05_Line Control 5-Khong lien mach.pptx.pdf",
+            "folder": "B5.DÒ LINE #5-VẠCH KHÔNG LIỀN",
+            "url": "media/b8b8fd33ed8d86711a99efd2.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-6",
+        "title": "Bài 6 · DÒ LINE #6-TỰ TRÁNH VẬT",
+        "resources": [
+          {
+            "name": "L5.B1.06_Line Control 6-Tự tránh vật.pptx.pdf",
+            "folder": "B6.DÒ LINE #6-TỰ TRÁNH VẬT",
+            "url": "media/55b10166e1027510f06c0aba.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-7",
+        "title": "Bài 7 · DÒ LINE #7-TỰ TRÁNH VẬT MÀU",
+        "resources": [
+          {
+            "name": "L5.B1.07_Line Control 7-Tự tránh vật màu.pptx.pdf",
+            "folder": "B7.DÒ LINE #7-TỰ TRÁNH VẬT MÀU",
+            "url": "media/2afcf8100c2ff92797ed5ef4.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-10",
+        "title": "Bài 10 · Thực hiện Sa bàn 1 WRO 2026",
+        "resources": [],
+        "legacy": false
+      },
+      {
+        "id": "bai-11",
+        "title": "Bài 11 · Thực hiện Sa bàn 1 WRO 2026",
+        "resources": [],
+        "legacy": false
+      },
+      {
+        "id": "bai-12",
+        "title": "Bài 12 · Thực hiện Sa bàn 1 WRO 2026",
+        "resources": [],
+        "legacy": false
+      },
+      {
+        "id": "bai-13",
+        "title": "Bài 13 · Thực hiện Sa bàn 1 WRO 2026",
+        "resources": [],
+        "legacy": false
+      },
+      {
+        "id": "bai-14",
+        "title": "Bài 14 · Thực hiện Sa bàn 1 WRO 2026",
+        "resources": [],
+        "legacy": false
+      },
+      {
+        "id": "bai-15",
+        "title": "Bài 15 · Thực hiện Sa bàn 1 WRO 2026",
+        "resources": [],
+        "legacy": false
+      },
+      {
+        "id": "bai-16",
+        "title": "Bài 16 · ÔN TẬP",
+        "resources": [],
+        "legacy": false
+      },
+      {
+        "id": "tai-lieu",
+        "title": "Tài liệu của Level",
+        "resources": [
+          {
+            "name": "BẢNG CHƯƠNG TRÌNH BÀI HỌC SPIKE LEVEL 5.pdf",
+            "folder": ".",
+            "url": "media/e5062a48248741fab2c57d81.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      }
+    ]
+  },
+  {
+    "id": "scratch-1",
+    "track": "Scratch",
+    "title": "Level 1",
+    "lessons": [
+      {
+        "id": "bai-1",
+        "title": "Bài 1",
+        "resources": [
+          {
+            "name": "L1.B1.Bai tap 1.pptx.pdf",
+            "folder": "SCRATCH LEVEL 1",
+            "url": "media/8624f51d4efcde644eb63a3e.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-2",
+        "title": "Bài 2 · Khu lap trinh",
+        "resources": [
+          {
+            "name": "L1.B2.Bai tap 2.pptx.pdf",
+            "folder": "SCRATCH LEVEL 1",
+            "url": "media/fa27f83586ec1cf3974e2b6c.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          },
+          {
+            "name": "L1.B2.Khu lap trinh.pptx.pdf",
+            "folder": "SCRATCH LEVEL 1",
+            "url": "media/6cbc2188c8af3a5b9e524ea1.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-3",
+        "title": "Bài 3 · Cac cau lenh co ban trong Scratch",
+        "resources": [
+          {
+            "name": "L1.B3.Bai tap 3.Game Hung tao.pptx.pdf",
+            "folder": "SCRATCH LEVEL 1",
+            "url": "media/bd5a031d3c5c59d5a66219fd.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          },
+          {
+            "name": "L1.B3.Cac cau lenh co ban trong Scratch.pptx.pdf",
+            "folder": "SCRATCH LEVEL 1",
+            "url": "media/13b5d0245368821f7088e26d.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-4",
+        "title": "Bài 4 · Chuyen dong va thiep sinh nhat",
+        "resources": [
+          {
+            "name": "L1.B4.Chuyen dong va thiep sinh nhat.pptx.pdf",
+            "folder": "SCRATCH LEVEL 1",
+            "url": "media/b030ab81e0659463af3a1660.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-5",
+        "title": "Bài 5",
+        "resources": [
+          {
+            "name": "L1.B5.Bai tap 5.Game ca lon san ca be.pptx.pdf",
+            "folder": "SCRATCH LEVEL 1",
+            "url": "media/0907eff6f5e582d5b69eea1e.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-6",
+        "title": "Bài 6 · Cac phep tinh toan vui",
+        "resources": [
+          {
+            "name": "L1.B6.Cac phep tinh toan vui.pptx.pdf",
+            "folder": "SCRATCH LEVEL 1",
+            "url": "media/58f99a051c1de8e393257ff6.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-7",
+        "title": "Bài 7 · CAC PHEP TOAN VUI",
+        "resources": [
+          {
+            "name": "B7.CAC PHEP TOAN VUI.pptx",
+            "folder": "SCRATCH LEVEL 1",
+            "url": "media/664f1b05785623e39ee62130.pptx",
+            "label": "PowerPoint",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "L1.B7.Game Pong.pptx.pdf",
+            "folder": "SCRATCH LEVEL 1",
+            "url": "media/7f6eace0b32fab810d99dd00.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-8",
+        "title": "Bài 8 · Lap trinh dong ho",
+        "resources": [
+          {
+            "name": "L1.B8.Lap trinh dong ho.pptx.pdf",
+            "folder": "SCRATCH LEVEL 1",
+            "url": "media/2b96317d0abec85481a1c769.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-9",
+        "title": "Bài 9 · PONG GAME",
+        "resources": [
+          {
+            "name": "B9.PONG GAME.pptx",
+            "folder": "SCRATCH LEVEL 1",
+            "url": "media/9e75335dab7631bb3aea6343.pptx",
+            "label": "PowerPoint",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "L1.B9.FLAPPY BIRD.pptx.pdf",
+            "folder": "SCRATCH LEVEL 1",
+            "url": "media/cc10fd5b17a101c27b644772.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-10",
+        "title": "Bài 10 · DONGHO",
+        "resources": [
+          {
+            "name": "B10.DONGHO.pptx",
+            "folder": "SCRATCH LEVEL 1",
+            "url": "media/8710689aa9a713d4e90057f9.pptx",
+            "label": "PowerPoint",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "B10.PONG GAME.pptx",
+            "folder": "SCRATCH LEVEL 1",
+            "url": "media/38dc3ad1f0ee01146acb9ecc.pptx",
+            "label": "PowerPoint",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "L1.B10.MR.Phong phi tieu.pptx.pdf",
+            "folder": "SCRATCH LEVEL 1",
+            "url": "media/fbeb1c70dce3deb3e141edaf.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-12",
+        "title": "Bài 12 · FLAPPY BIRD",
+        "resources": [
+          {
+            "name": "B12.FLAPPY BIRD.pptx",
+            "folder": "SCRATCH LEVEL 1",
+            "url": "media/c6eedd3d9071851df6494717.pptx",
+            "label": "PowerPoint",
+            "kind": "file",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-13",
+        "title": "Bài 13 · DUONG LEN DINH OLYMPIA",
+        "resources": [
+          {
+            "name": "B13.DUONG LEN DINH OLYMPIA.pptx",
+            "folder": "SCRATCH LEVEL 1",
+            "url": "media/3a3eaa37e08422d52bc7bf5a.pptx",
+            "label": "PowerPoint",
+            "kind": "file",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "tài liệu chung",
+        "title": "Tài liệu chung",
+        "resources": [
+          {
+            "name": "CHƯƠNG TRÌNH SCRATCH 1.pdf",
+            "folder": "SCRATCH LEVEL 1",
+            "url": "media/a7d34ddf356ed77f8c739f22.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          },
+          {
+            "name": "Đường lên đỉnh Olympia.pptx",
+            "folder": "SCRATCH LEVEL 1",
+            "url": "media/9894b1b4b8db243eae29e0e2.pptx",
+            "label": "PowerPoint",
+            "kind": "file",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      }
+    ]
+  },
+  {
+    "id": "scratch-2",
+    "track": "Scratch",
+    "title": "Level 2",
+    "lessons": [
+      {
+        "id": "bai-1",
+        "title": "Bài 1 · PHONG TRANH VA TIEU DIET VIRUS CORONA",
+        "resources": [
+          {
+            "name": "B01.PHONG TRANH VA TIEU DIET VIRUS CORONA.pdf",
+            "folder": "SCRATCH LEVEL 2",
+            "url": "media/64431197b803bfb52284bb7b.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          },
+          {
+            "name": "B01.PHONG TRANH VA TIEU DIET VIRUS CORONA.pptx",
+            "folder": "SCRATCH LEVEL 2",
+            "url": "media/a8457b1688101490b1acd425.pptx",
+            "label": "PowerPoint",
+            "kind": "file",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-2",
+        "title": "Bài 2 · BANG QUA DUONG",
+        "resources": [
+          {
+            "name": "B02.BANG QUA DUONG.pptx",
+            "folder": "SCRATCH LEVEL 2",
+            "url": "media/336d9773beb16379683a6193.pptx",
+            "label": "PowerPoint",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "B02.TIM QUY LUAT CUA DAY SO.pdf",
+            "folder": "SCRATCH LEVEL 2",
+            "url": "media/5768fc4d1e869ded42870569.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          },
+          {
+            "name": "B02.TIM QUY LUAT CUA DAY SO.pptx",
+            "folder": "SCRATCH LEVEL 2",
+            "url": "media/cc4a9a3626e20e62c5a88253.pptx",
+            "label": "PowerPoint",
+            "kind": "file",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-6",
+        "title": "Bài 6 · DAT DOM",
+        "resources": [
+          {
+            "name": "B06.DAT DOM.pdf",
+            "folder": "SCRATCH LEVEL 2",
+            "url": "media/059ee97274349a3417111ebf.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          },
+          {
+            "name": "B06.DAT DOM.pptx",
+            "folder": "SCRATCH LEVEL 2",
+            "url": "media/504f0821f5e1153d9391362a.pptx",
+            "label": "PowerPoint",
+            "kind": "file",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-10",
+        "title": "Bài 10 · TIM QUY LUAT CUA DAY SO CHIA HET CHO 3",
+        "resources": [
+          {
+            "name": "B10.TIM QUY LUAT CUA DAY SO CHIA HET CHO 3.pdf",
+            "folder": "SCRATCH LEVEL 2",
+            "url": "media/0e3f01dc2f9845be6e51ae1d.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          },
+          {
+            "name": "B10.TIM QUY LUAT CUA DAY SO CHIA HET CHO 3.pptx",
+            "folder": "SCRATCH LEVEL 2",
+            "url": "media/079a983fceba8f0920aecb00.pptx",
+            "label": "PowerPoint",
+            "kind": "file",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-12",
+        "title": "Bài 12 · BAN MAY BAY",
+        "resources": [
+          {
+            "name": "B12.BAN MAY BAY.pdf",
+            "folder": "SCRATCH LEVEL 2",
+            "url": "media/0372af740ddf1d01e186d5ff.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          },
+          {
+            "name": "B12.BAN MAY BAY.pptx",
+            "folder": "SCRATCH LEVEL 2",
+            "url": "media/c3198f63d67a4f60fc8f9d6d.pptx",
+            "label": "PowerPoint",
+            "kind": "file",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-13",
+        "title": "Bài 13 · PHONG PHI TIEU",
+        "resources": [
+          {
+            "name": "B13.PHONG PHI TIEU.pdf",
+            "folder": "SCRATCH LEVEL 2",
+            "url": "media/98f83553525bb20150a6ce55.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          },
+          {
+            "name": "B13.PHONG PHI TIEU.pptx",
+            "folder": "SCRATCH LEVEL 2",
+            "url": "media/4f4d27e910da378f6b238d61.pptx",
+            "label": "PowerPoint",
+            "kind": "file",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-14",
+        "title": "Bài 14 · TU DIEN ONPU",
+        "resources": [
+          {
+            "name": "B14.TU DIEN ONPU.pdf",
+            "folder": "SCRATCH LEVEL 2",
+            "url": "media/881b0452a2bb6e83791dde8b.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          },
+          {
+            "name": "B14.TU DIEN ONPU.pptx",
+            "folder": "SCRATCH LEVEL 2",
+            "url": "media/81e3abf43d457dab49f7d8de.pptx",
+            "label": "PowerPoint",
+            "kind": "file",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-16",
+        "title": "Bài 16 · ON TAP",
+        "resources": [
+          {
+            "name": "B16.ON TAP.pdf",
+            "folder": "SCRATCH LEVEL 2",
+            "url": "media/309f4d774bfa8a2123a9c680.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          },
+          {
+            "name": "B16.ON TAP.pptx",
+            "folder": "SCRATCH LEVEL 2",
+            "url": "media/048a376d1ee255f9f62dd992.pptx",
+            "label": "PowerPoint",
+            "kind": "file",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "tài liệu chung",
+        "title": "Tài liệu chung",
+        "resources": [
+          {
+            "name": "CHƯƠNG TRÌNH SCRATCH 2.pdf",
+            "folder": "SCRATCH LEVEL 2",
+            "url": "media/5b8224b321b7316007e9a543.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          },
+          {
+            "name": "Đề cương Scratch level 2.docx",
+            "folder": "SCRATCH LEVEL 2",
+            "url": "media/540bf29977be15bb33050fa2.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      }
+    ]
+  },
+  {
+    "id": "scratch-3",
+    "track": "Scratch",
+    "title": "Level 3",
+    "lessons": [
+      {
+        "id": "bai-1",
+        "title": "Bài 1 · VE HINH HOA",
+        "resources": [
+          {
+            "name": "B1.VE HINH HOA.pptx",
+            "folder": "SCRATCH LEVEL 3",
+            "url": "media/7363cb935037ab2d20a95e0c.pptx",
+            "label": "PowerPoint",
+            "kind": "file",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-2",
+        "title": "Bài 2 · VE HINH VUONG VA TINH DIEN TICH",
+        "resources": [
+          {
+            "name": "B2.VE HINH VUONG VA TINH DIEN TICH.pptx",
+            "folder": "SCRATCH LEVEL 3",
+            "url": "media/a80ae8b85a7a1adacac05e6e.pptx",
+            "label": "PowerPoint",
+            "kind": "file",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-3",
+        "title": "Bài 3 · DAY SO MOT CHIEU",
+        "resources": [
+          {
+            "name": "B3.DAY SO MOT CHIEU.pptx",
+            "folder": "SCRATCH LEVEL 3",
+            "url": "media/416edf4e99d9ffbcebdd3701.pptx",
+            "label": "PowerPoint",
+            "kind": "file",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-4",
+        "title": "Bài 4 · MEO DUOI CHUOT",
+        "resources": [
+          {
+            "name": "B4.MEO DUOI CHUOT.pptx",
+            "folder": "SCRATCH LEVEL 3",
+            "url": "media/5f4e676c9d02297cf4afd5fd.pptx",
+            "label": "PowerPoint",
+            "kind": "file",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-5",
+        "title": "Bài 5 · TIM DUONG DI NGAN NHAT",
+        "resources": [
+          {
+            "name": "B5.TIM DUONG DI NGAN NHAT.pptx",
+            "folder": "SCRATCH LEVEL 3",
+            "url": "media/e8c9aa3865bcd465c7e39013.pptx",
+            "label": "PowerPoint",
+            "kind": "file",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-6",
+        "title": "Bài 6 · XU LY DAY SO",
+        "resources": [
+          {
+            "name": "B6.XU LY DAY SO.pptx",
+            "folder": "SCRATCH LEVEL 3",
+            "url": "media/2a8ec386a68a2ebaa517a941.pptx",
+            "label": "PowerPoint",
+            "kind": "file",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-7",
+        "title": "Bài 7 · TIM KIEM KY TU",
+        "resources": [
+          {
+            "name": "B7.TIM KIEM KY TU.pptx",
+            "folder": "SCRATCH LEVEL 3",
+            "url": "media/9b9dbccaa00363fcdae34f77.pptx",
+            "label": "PowerPoint",
+            "kind": "file",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-8",
+        "title": "Bài 8 · VE HOA PHUONG",
+        "resources": [
+          {
+            "name": "B8.VE HOA PHUONG.pptx",
+            "folder": "SCRATCH LEVEL 3",
+            "url": "media/2fa46c20e23240bb9167710b.pptx",
+            "label": "PowerPoint",
+            "kind": "file",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-9",
+        "title": "Bài 9 · SO HOAN HAO",
+        "resources": [
+          {
+            "name": "B9.SO HOAN HAO.pptx",
+            "folder": "SCRATCH LEVEL 3",
+            "url": "media/a539c400519a06010d478516.pptx",
+            "label": "PowerPoint",
+            "kind": "file",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-10",
+        "title": "Bài 10 · TRA CUU DIEM",
+        "resources": [
+          {
+            "name": "B10.TRA CUU DIEM.pptx",
+            "folder": "SCRATCH LEVEL 3",
+            "url": "media/d8c5cb25b0239bf49895cf75.pptx",
+            "label": "PowerPoint",
+            "kind": "file",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-11",
+        "title": "Bài 11 · THONG TIN VE TINH,THANH PHO",
+        "resources": [
+          {
+            "name": "B11.THONG TIN VE TINH,THANH PHO.pptx",
+            "folder": "SCRATCH LEVEL 3",
+            "url": "media/0b8c453d8e7ba79d2d081d39.pptx",
+            "label": "PowerPoint",
+            "kind": "file",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-12",
+        "title": "Bài 12 · HINH SAO, VAN DUNG DE THI",
+        "resources": [
+          {
+            "name": "B12.HINH SAO, VAN DUNG DE THI.pptx",
+            "folder": "SCRATCH LEVEL 3",
+            "url": "media/1bf9469835821a3686929af5.pptx",
+            "label": "PowerPoint",
+            "kind": "file",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-13",
+        "title": "Bài 13 · DOI TIEN",
+        "resources": [
+          {
+            "name": "B13.DOI TIEN.pptx",
+            "folder": "SCRATCH LEVEL 3",
+            "url": "media/49e32aa0747060288683ecf0.pptx",
+            "label": "PowerPoint",
+            "kind": "file",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-14",
+        "title": "Bài 14 · BAI TOAN DONG NUOC",
+        "resources": [
+          {
+            "name": "B14. BAI TOAN DONG NUOC.pptx",
+            "folder": "SCRATCH LEVEL 3",
+            "url": "media/fbde4cec05d028922ce97193.pptx",
+            "label": "PowerPoint",
+            "kind": "file",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-15",
+        "title": "Bài 15 · ON TAP",
+        "resources": [
+          {
+            "name": "B15.ON TAP.pptx",
+            "folder": "SCRATCH LEVEL 3",
+            "url": "media/199e103c7c73011c0fc4efc9.pptx",
+            "label": "PowerPoint",
+            "kind": "file",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "tài liệu chung",
+        "title": "Tài liệu chung",
+        "resources": [
+          {
+            "name": "Bài 1_ Vẽ hoa sen.docx",
+            "folder": "SCRATCH LEVEL 3",
+            "url": "media/25acca40393fbad9c40014f7.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "CHƯƠNG TRÌNH SCRATCH 3.pdf",
+            "folder": "SCRATCH LEVEL 3",
+            "url": "media/7c8fbdd7c15b7788026f097f.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          },
+          {
+            "name": "Một số bài toán gợi ý ở level 3.docx",
+            "folder": "SCRATCH LEVEL 3",
+            "url": "media/4a56018028abf3aefd010a15.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      }
+    ]
+  },
+  {
+    "id": "scratch-4",
+    "track": "Scratch",
+    "title": "Level 4",
+    "lessons": [
+      {
+        "id": "bai-1",
+        "title": "Bài 1 · Jumping Game",
+        "resources": [
+          {
+            "name": "B1.Jumping Game.pptx",
+            "folder": "SCRATCH LEVEL 4",
+            "url": "media/cf54d2b29a75aaf5969a5c6a.pptx",
+            "label": "PowerPoint",
+            "kind": "file",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-2",
+        "title": "Bài 2 · Rồng săn dơi",
+        "resources": [
+          {
+            "name": "B2.Rồng săn dơi.pptx",
+            "folder": "SCRATCH LEVEL 4",
+            "url": "media/81332bb2410747bf91155240.pptx",
+            "label": "PowerPoint",
+            "kind": "file",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-3",
+        "title": "Bài 3 · Máy tính",
+        "resources": [
+          {
+            "name": "B3.Máy tính.pptx",
+            "folder": "SCRATCH LEVEL 4",
+            "url": "media/f0f1585b85753d38c13be76c.pptx",
+            "label": "PowerPoint",
+            "kind": "file",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-4",
+        "title": "Bài 4 · Thế giới nghệ thuật",
+        "resources": [
+          {
+            "name": "B4.Thế giới nghệ thuật.pptx",
+            "folder": "SCRATCH LEVEL 4",
+            "url": "media/1cbf9a3bbbf3d4f2c58650d2.pptx",
+            "label": "PowerPoint",
+            "kind": "file",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-5",
+        "title": "Bài 5 · Thế giới công nghệ",
+        "resources": [
+          {
+            "name": "B5.Thế giới công nghệ.pptx",
+            "folder": "SCRATCH LEVEL 4",
+            "url": "media/bc5f457c68a47af54e1b4a87.pptx",
+            "label": "PowerPoint",
+            "kind": "file",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-6",
+        "title": "Bài 6 · Trò chơi bóng rổ",
+        "resources": [
+          {
+            "name": "B6.Trò chơi bóng rổ.pptx",
+            "folder": "SCRATCH LEVEL 4",
+            "url": "media/1768747815db8e8a3b2d1f87.pptx",
+            "label": "PowerPoint",
+            "kind": "file",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-7",
+        "title": "Bài 7 · Cuộc đua vượt chướng ngại vật",
+        "resources": [
+          {
+            "name": "B7.Cuộc đua vượt chướng ngại vật.pptx",
+            "folder": "SCRATCH LEVEL 4",
+            "url": "media/7419617c6d74ad8f99fc0e4e.pptx",
+            "label": "PowerPoint",
+            "kind": "file",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-8",
+        "title": "Bài 8 · Cuộc đua vượt chướng ngại vật(nâng cao)",
+        "resources": [
+          {
+            "name": "B8.Cuộc đua vượt chướng ngại vật(nâng cao).pptx",
+            "folder": "SCRATCH LEVEL 4",
+            "url": "media/3392510038a25872a8d2bc12.pptx",
+            "label": "PowerPoint",
+            "kind": "file",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-9",
+        "title": "Bài 9 · ONTAP",
+        "resources": [
+          {
+            "name": "B9.ONTAP.pptx",
+            "folder": "SCRATCH LEVEL 4",
+            "url": "media/7e7b38abe76d3ce34f5fd2eb.pptx",
+            "label": "PowerPoint",
+            "kind": "file",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-10",
+        "title": "Bài 10 · Ý tưởng dự án",
+        "resources": [
+          {
+            "name": "B10.Ý tưởng dự án.pptx",
+            "folder": "SCRATCH LEVEL 4",
+            "url": "media/2308815513f378c76f28a358.pptx",
+            "label": "PowerPoint",
+            "kind": "file",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-11",
+        "title": "Bài 11 · Thiết kế và lập trình dự án",
+        "resources": [
+          {
+            "name": "B11.Thiết kế và lập trình dự án.pptx",
+            "folder": "SCRATCH LEVEL 4",
+            "url": "media/a12449dea7b215fe2244cb56.pptx",
+            "label": "PowerPoint",
+            "kind": "file",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-12",
+        "title": "Bài 12 · Trình bày ý tưởng cuối khóa",
+        "resources": [
+          {
+            "name": "B12.Trình bày ý tưởng cuối khóa.pptx",
+            "folder": "SCRATCH LEVEL 4",
+            "url": "media/8287edde79d6520c92574142.pptx",
+            "label": "PowerPoint",
+            "kind": "file",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-13",
+        "title": "Bài 13 · Library Manager",
+        "resources": [
+          {
+            "name": "13.Library Manager.pptx",
+            "folder": "SCRATCH LEVEL 4",
+            "url": "media/6c701385fc33447a8f8e5c34.pptx",
+            "label": "PowerPoint",
+            "kind": "file",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-14",
+        "title": "Bài 14 · ROLLING DICE GAME",
+        "resources": [
+          {
+            "name": "14.ROLLING DICE GAME.pptx",
+            "folder": "SCRATCH LEVEL 4",
+            "url": "media/f0fe53efdc8da23e1f545331.pptx",
+            "label": "PowerPoint",
+            "kind": "file",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-15",
+        "title": "Bài 15 · Vending Machine",
+        "resources": [
+          {
+            "name": "15.Vending Machine.pptx",
+            "folder": "SCRATCH LEVEL 4",
+            "url": "media/7876e12253728a0ce876000c.pptx",
+            "label": "PowerPoint",
+            "kind": "file",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-16",
+        "title": "Bài 16 · WASTE SORTING",
+        "resources": [
+          {
+            "name": "16.WASTE SORTING.pptx",
+            "folder": "SCRATCH LEVEL 4",
+            "url": "media/703bb6017ac40b553a99f674.pptx",
+            "label": "PowerPoint",
+            "kind": "file",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "tài liệu chung",
+        "title": "Tài liệu chung",
+        "resources": [
+          {
+            "name": "CHƯƠNG TRÌNH SCRATCH LEVEL 4.pdf",
+            "folder": "SCRATCH LEVEL 4",
+            "url": "media/3bea782684eedf67c71a1e4b.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      }
+    ]
+  },
+  {
+    "id": "scratch-5",
+    "track": "Scratch",
+    "title": "Level 5",
+    "lessons": [
+      {
+        "id": "bai-1",
+        "title": "Bài 1",
+        "resources": [
+          {
+            "name": "L5.THT-B1.pptx",
+            "folder": "SCRATCH LEVEL 5-TIN HỌC TRẺ 1/BÀI GIẢNG",
+            "url": "media/f179e98660fc6377f0d4db2f.pptx",
+            "label": "PowerPoint",
+            "kind": "file",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-2",
+        "title": "Bài 2",
+        "resources": [
+          {
+            "name": "L5.THT-B2.pptx",
+            "folder": "SCRATCH LEVEL 5-TIN HỌC TRẺ 1/BÀI GIẢNG",
+            "url": "media/9bc513b8dd50edfcdd979a6d.pptx",
+            "label": "PowerPoint",
+            "kind": "file",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-3",
+        "title": "Bài 3",
+        "resources": [
+          {
+            "name": "L5.THT-B3.pptx",
+            "folder": "SCRATCH LEVEL 5-TIN HỌC TRẺ 1/BÀI GIẢNG",
+            "url": "media/bc2ff2f7369cdd95b519b1f0.pptx",
+            "label": "PowerPoint",
+            "kind": "file",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-4",
+        "title": "Bài 4",
+        "resources": [
+          {
+            "name": "L5.THT-B4.pptx",
+            "folder": "SCRATCH LEVEL 5-TIN HỌC TRẺ 1/BÀI GIẢNG",
+            "url": "media/dc85055fddb33ba6b451aa46.pptx",
+            "label": "PowerPoint",
+            "kind": "file",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-5",
+        "title": "Bài 5",
+        "resources": [
+          {
+            "name": "L5.THT-B5.pptx",
+            "folder": "SCRATCH LEVEL 5-TIN HỌC TRẺ 1/BÀI GIẢNG",
+            "url": "media/7adfd91a823e9d93e58890e2.pptx",
+            "label": "PowerPoint",
+            "kind": "file",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-6",
+        "title": "Bài 6",
+        "resources": [
+          {
+            "name": "L5.THT-B6.pptx",
+            "folder": "SCRATCH LEVEL 5-TIN HỌC TRẺ 1/BÀI GIẢNG",
+            "url": "media/e6b2750f276875533ae190d5.pptx",
+            "label": "PowerPoint",
+            "kind": "file",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-7",
+        "title": "Bài 7",
+        "resources": [
+          {
+            "name": "L5.THT-B7.pptx",
+            "folder": "SCRATCH LEVEL 5-TIN HỌC TRẺ 1/BÀI GIẢNG",
+            "url": "media/b11e560e1d783587cc82a2a2.pptx",
+            "label": "PowerPoint",
+            "kind": "file",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-8",
+        "title": "Bài 8",
+        "resources": [
+          {
+            "name": "L5.THT-B8.pptx",
+            "folder": "SCRATCH LEVEL 5-TIN HỌC TRẺ 1/BÀI GIẢNG",
+            "url": "media/03886a034897d1c0bbb7df9c.pptx",
+            "label": "PowerPoint",
+            "kind": "file",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-9",
+        "title": "Bài 9",
+        "resources": [
+          {
+            "name": "L5.THT-B9.pptx",
+            "folder": "SCRATCH LEVEL 5-TIN HỌC TRẺ 1/BÀI GIẢNG",
+            "url": "media/cadc590bef474c183e31b69c.pptx",
+            "label": "PowerPoint",
+            "kind": "file",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-10",
+        "title": "Bài 10",
+        "resources": [
+          {
+            "name": "L5.THT-B10.pptx",
+            "folder": "SCRATCH LEVEL 5-TIN HỌC TRẺ 1/BÀI GIẢNG",
+            "url": "media/b9c941153eaa421dbed76baf.pptx",
+            "label": "PowerPoint",
+            "kind": "file",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-11",
+        "title": "Bài 11",
+        "resources": [
+          {
+            "name": "L5.THT-B11.pptx",
+            "folder": "SCRATCH LEVEL 5-TIN HỌC TRẺ 1/BÀI GIẢNG",
+            "url": "media/9133fac3d93fec2c91d12ad6.pptx",
+            "label": "PowerPoint",
+            "kind": "file",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-12",
+        "title": "Bài 12",
+        "resources": [
+          {
+            "name": "L5.THT-B12.pptx",
+            "folder": "SCRATCH LEVEL 5-TIN HỌC TRẺ 1/BÀI GIẢNG",
+            "url": "media/29f7bc1aade3f47d19f2cc85.pptx",
+            "label": "PowerPoint",
+            "kind": "file",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-13",
+        "title": "Bài 13",
+        "resources": [
+          {
+            "name": "L5.THT-B13.pptx",
+            "folder": "SCRATCH LEVEL 5-TIN HỌC TRẺ 1/BÀI GIẢNG",
+            "url": "media/e3fffb3cfb2778f3b9bd3689.pptx",
+            "label": "PowerPoint",
+            "kind": "file",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-14",
+        "title": "Bài 14",
+        "resources": [
+          {
+            "name": "L5.THT-B14.pptx",
+            "folder": "SCRATCH LEVEL 5-TIN HỌC TRẺ 1/BÀI GIẢNG",
+            "url": "media/c20edbf28415799e2cbd50c1.pptx",
+            "label": "PowerPoint",
+            "kind": "file",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-15",
+        "title": "Bài 15",
+        "resources": [
+          {
+            "name": "L5.THT-B15.pptx",
+            "folder": "SCRATCH LEVEL 5-TIN HỌC TRẺ 1/BÀI GIẢNG",
+            "url": "media/cef72a1321d71d6404d9ff4b.pptx",
+            "label": "PowerPoint",
+            "kind": "file",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-16",
+        "title": "Bài 16",
+        "resources": [
+          {
+            "name": "L5.THT-B16.pptx",
+            "folder": "SCRATCH LEVEL 5-TIN HỌC TRẺ 1/BÀI GIẢNG",
+            "url": "media/974fd6c380c9513b6bf5d553.pptx",
+            "label": "PowerPoint",
+            "kind": "file",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bài tập",
+        "title": "BÀI TẬP",
+        "resources": [
+          {
+            "name": "B1-Tinh tong day so.jpg",
+            "folder": "SCRATCH LEVEL 5-TIN HỌC TRẺ 1/BÀI TẬP",
+            "url": "media/654db38eb7113dd7ffdc26e8.jpg",
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null
+          },
+          {
+            "name": "B2-Tinh tien di sieu thi.jpg",
+            "folder": "SCRATCH LEVEL 5-TIN HỌC TRẺ 1/BÀI TẬP",
+            "url": "media/bd7b4f4cf34ec0f215d83605.jpg",
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null
+          },
+          {
+            "name": "B3-Tinh tien di xem phim.jpg",
+            "folder": "SCRATCH LEVEL 5-TIN HỌC TRẺ 1/BÀI TẬP",
+            "url": "media/cbe4ac17d1054c499de94f8b.jpg",
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null
+          },
+          {
+            "name": "B4-Trong cay.jpg",
+            "folder": "SCRATCH LEVEL 5-TIN HỌC TRẺ 1/BÀI TẬP",
+            "url": "media/b525359d52bddfb3c8c23d28.jpg",
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "tài liệu chung",
+        "title": "Tài liệu chung",
+        "resources": [
+          {
+            "name": "link youtube.txt",
+            "folder": "SCRATCH LEVEL 5-TIN HỌC TRẺ 1",
+            "url": "media/6d7579b2fbe507f5ede302da.txt",
+            "label": "Văn bản",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "Một số bài tập link.docx",
+            "folder": "SCRATCH LEVEL 5-TIN HỌC TRẺ 1",
+            "url": "media/6365fc78e9e0d17b7920f903.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "SCRATCH LEVEL 5.docx",
+            "folder": "SCRATCH LEVEL 5-TIN HỌC TRẺ 1",
+            "url": "media/d112b5ece39e9ef50ebc326c.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "đề thi",
+        "title": "ĐỀ THI",
+        "resources": [
+          {
+            "name": "55.KH.THVTS.02.11.2026.signed.signed.pdf",
+            "folder": "SCRATCH LEVEL 5-TIN HỌC TRẺ 1/ĐỀ THI",
+            "url": "media/b7ad4841691fe0d30c3e8d26.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          },
+          {
+            "name": "Tin hoc khong chuyen 1.jpg",
+            "folder": "SCRATCH LEVEL 5-TIN HỌC TRẺ 1/ĐỀ THI",
+            "url": "media/4519a87b35885dceb6ccff4f.jpg",
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null
+          },
+          {
+            "name": "Tin hoc khong chuyen 2.jpg",
+            "folder": "SCRATCH LEVEL 5-TIN HỌC TRẺ 1/ĐỀ THI",
+            "url": "media/eeccc25a76591d8ac41806d1.jpg",
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      }
+    ]
+  },
+  {
+    "id": "scratch-6",
+    "track": "Scratch",
+    "title": "Level 6",
+    "lessons": [
+      {
+        "id": "bai-1",
+        "title": "Bài 1",
+        "resources": [
+          {
+            "name": "L6.THT-B1.pptx",
+            "folder": "SCRATCH LEVEL 6-TIN HỌC TRẺ 2/BÀI GIẢNG",
+            "url": "media/55e5de08bc4e04f17afe8cca.pptx",
+            "label": "PowerPoint",
+            "kind": "file",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-2",
+        "title": "Bài 2",
+        "resources": [
+          {
+            "name": "L6.THT-B2.pptx",
+            "folder": "SCRATCH LEVEL 6-TIN HỌC TRẺ 2/BÀI GIẢNG",
+            "url": "media/805b06ae35fa45d927e4b035.pptx",
+            "label": "PowerPoint",
+            "kind": "file",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-3",
+        "title": "Bài 3",
+        "resources": [
+          {
+            "name": "L6.THT-B3.pptx",
+            "folder": "SCRATCH LEVEL 6-TIN HỌC TRẺ 2/BÀI GIẢNG",
+            "url": "media/f7737bc3b345ec87dd5b37e5.pptx",
+            "label": "PowerPoint",
+            "kind": "file",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-4",
+        "title": "Bài 4",
+        "resources": [
+          {
+            "name": "L6.THT-B4.pptx",
+            "folder": "SCRATCH LEVEL 6-TIN HỌC TRẺ 2/BÀI GIẢNG",
+            "url": "media/b1c571199ee98a22b1da938c.pptx",
+            "label": "PowerPoint",
+            "kind": "file",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-5",
+        "title": "Bài 5",
+        "resources": [
+          {
+            "name": "L6.THT-B5.pptx",
+            "folder": "SCRATCH LEVEL 6-TIN HỌC TRẺ 2/BÀI GIẢNG",
+            "url": "media/412d115dfe1757e2f7e83812.pptx",
+            "label": "PowerPoint",
+            "kind": "file",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-6",
+        "title": "Bài 6",
+        "resources": [
+          {
+            "name": "L6.THT-B6.pptx",
+            "folder": "SCRATCH LEVEL 6-TIN HỌC TRẺ 2/BÀI GIẢNG",
+            "url": "media/54dd488db12b008aa46f34f2.pptx",
+            "label": "PowerPoint",
+            "kind": "file",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-7",
+        "title": "Bài 7",
+        "resources": [
+          {
+            "name": "L6.THT-B7.pptx",
+            "folder": "SCRATCH LEVEL 6-TIN HỌC TRẺ 2/BÀI GIẢNG",
+            "url": "media/bc28c87378d3da9c7eb34e5b.pptx",
+            "label": "PowerPoint",
+            "kind": "file",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-8",
+        "title": "Bài 8",
+        "resources": [
+          {
+            "name": "L6.THT-B8.pptx",
+            "folder": "SCRATCH LEVEL 6-TIN HỌC TRẺ 2/BÀI GIẢNG",
+            "url": "media/67334a3acbcf799d22452972.pptx",
+            "label": "PowerPoint",
+            "kind": "file",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-9",
+        "title": "Bài 9",
+        "resources": [
+          {
+            "name": "L6.THT-B9.pptx",
+            "folder": "SCRATCH LEVEL 6-TIN HỌC TRẺ 2/BÀI GIẢNG",
+            "url": "media/626c10711bf2db275aac07d3.pptx",
+            "label": "PowerPoint",
+            "kind": "file",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-10",
+        "title": "Bài 10",
+        "resources": [
+          {
+            "name": "L6.THT-B10.pptx",
+            "folder": "SCRATCH LEVEL 6-TIN HỌC TRẺ 2/BÀI GIẢNG",
+            "url": "media/8da2244352e37c26731737a2.pptx",
+            "label": "PowerPoint",
+            "kind": "file",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-11",
+        "title": "Bài 11",
+        "resources": [
+          {
+            "name": "L6.THT-B11.pptx",
+            "folder": "SCRATCH LEVEL 6-TIN HỌC TRẺ 2/BÀI GIẢNG",
+            "url": "media/018473ec2acb05818f581c09.pptx",
+            "label": "PowerPoint",
+            "kind": "file",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-12",
+        "title": "Bài 12",
+        "resources": [
+          {
+            "name": "L6.THT-B12.pptx",
+            "folder": "SCRATCH LEVEL 6-TIN HỌC TRẺ 2/BÀI GIẢNG",
+            "url": "media/a73d174d7dc4f5dd27b99aa9.pptx",
+            "label": "PowerPoint",
+            "kind": "file",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-13",
+        "title": "Bài 13",
+        "resources": [
+          {
+            "name": "L6.THT-B13.pptx",
+            "folder": "SCRATCH LEVEL 6-TIN HỌC TRẺ 2/BÀI GIẢNG",
+            "url": "media/010e9b0a6c5cbf563174bf97.pptx",
+            "label": "PowerPoint",
+            "kind": "file",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-14",
+        "title": "Bài 14",
+        "resources": [
+          {
+            "name": "L6.THT-B14.pptx",
+            "folder": "SCRATCH LEVEL 6-TIN HỌC TRẺ 2/BÀI GIẢNG",
+            "url": "media/bb83de915c576816415d197a.pptx",
+            "label": "PowerPoint",
+            "kind": "file",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-15",
+        "title": "Bài 15",
+        "resources": [
+          {
+            "name": "L6.THT-B15.pptx",
+            "folder": "SCRATCH LEVEL 6-TIN HỌC TRẺ 2/BÀI GIẢNG",
+            "url": "media/691ae9193c187df9d0d795b3.pptx",
+            "label": "PowerPoint",
+            "kind": "file",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bai-16",
+        "title": "Bài 16",
+        "resources": [
+          {
+            "name": "L6.THT-B16.pptx",
+            "folder": "SCRATCH LEVEL 6-TIN HỌC TRẺ 2/BÀI GIẢNG",
+            "url": "media/d27de299e170169cf4492a9f.pptx",
+            "label": "PowerPoint",
+            "kind": "file",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "tài liệu chung",
+        "title": "Tài liệu chung",
+        "resources": [
+          {
+            "name": "LẬP TRÌNH SCRATCH LEVEL 6.docx",
+            "folder": "SCRATCH LEVEL 6-TIN HỌC TRẺ 2",
+            "url": "media/1269512d3aa1c1f0bb49ef57.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      }
+    ]
+  },
+  {
+    "id": "scratch-bootcamp",
+    "track": "Scratch",
+    "title": "Bootcamp",
+    "lessons": [
+      {
+        "id": "ban may bay",
+        "title": "BAN MAY BAY",
+        "resources": [
+          {
+            "name": "BAN MAY BAY.pptx",
+            "folder": "SCRATCH-BOOTCAMP-1",
+            "url": "media/8cc95d23ef8612ad2d66fe9d.pptx",
+            "label": "PowerPoint",
+            "kind": "file",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "ban phao hoa",
+        "title": "Ban phao hoa",
+        "resources": [
+          {
+            "name": "Ban phao hoa.pptx",
+            "folder": "SCRATCH-BOOTCAMP-1",
+            "url": "media/9869b58329019e8a963e7dfa.pptx",
+            "label": "PowerPoint",
+            "kind": "file",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "bang qua duong",
+        "title": "BANG QUA DUONG",
+        "resources": [
+          {
+            "name": "BANG QUA DUONG.pptx",
+            "folder": "SCRATCH-BOOTCAMP-1",
+            "url": "media/ea3d8cabe7a32b8e4659c8be.pptx",
+            "label": "PowerPoint",
+            "kind": "file",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "ca lon san ca be",
+        "title": "CA LON SAN CA BE",
+        "resources": [
+          {
+            "name": "CA LON SAN CA BE.pptx",
+            "folder": "SCRATCH-BOOTCAMP-1",
+            "url": "media/a72000dd31baa599a4e08513.pptx",
+            "label": "PowerPoint",
+            "kind": "file",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "collect apples",
+        "title": "COLLECT APPLES",
+        "resources": [
+          {
+            "name": "COLLECT APPLES.pptx",
+            "folder": "SCRATCH-BOOTCAMP-1",
+            "url": "media/e297328baea2791887a6da0b.pptx",
+            "label": "PowerPoint",
+            "kind": "file",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "dat boom",
+        "title": "DAT BOOM",
+        "resources": [
+          {
+            "name": "DAT BOOM.pptx",
+            "folder": "SCRATCH-BOOTCAMP-1",
+            "url": "media/ed37bfe46b2737a5830339fb.pptx",
+            "label": "PowerPoint",
+            "kind": "file",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "game dua xe",
+        "title": "GAME DUA XE",
+        "resources": [
+          {
+            "name": "GAME DUA XE.pptx",
+            "folder": "SCRATCH-BOOTCAMP-1",
+            "url": "media/10e4fb025243a6cd467e74cf.pptx",
+            "label": "PowerPoint",
+            "kind": "file",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "game rapidroll",
+        "title": "GAME RAPIDROLL",
+        "resources": [
+          {
+            "name": "GAME RAPIDROLL.pptx",
+            "folder": "SCRATCH-BOOTCAMP-1",
+            "url": "media/a5b0c2e34dd7e2f6af3ae2b9.pptx",
+            "label": "PowerPoint",
+            "kind": "file",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "đèn giao thông",
+        "title": "ĐÈN GIAO THÔNG",
+        "resources": [
+          {
+            "name": "ĐÈN GIAO THÔNG.pptx",
+            "folder": "SCRATCH-BOOTCAMP-1",
+            "url": "media/b774777e22d39884d8116b42.pptx",
+            "label": "PowerPoint",
+            "kind": "file",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      }
+    ]
+  },
+  {
+    "id": "scratch-de-thi",
+    "track": "Scratch",
+    "title": "Đề thi Tin học trẻ",
+    "lessons": [
+      {
+        "id": "năm 2021",
+        "title": "Năm 2021",
+        "resources": [
+          {
+            "name": "2021 CKA Bai 1.pdf",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2021/THT toàn quốc 2021",
+            "url": "media/2a0ddf96f215fa08fc4a9bb9.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          },
+          {
+            "name": "2021 CKA Bai 2.pdf",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2021/THT toàn quốc 2021",
+            "url": "media/2d72db2b23934b482b057471.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          },
+          {
+            "name": "2021 CKA Bai 3.pdf",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2021/THT toàn quốc 2021",
+            "url": "media/27d683a2a2a943cd2ae24c24.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          },
+          {
+            "name": "bài 1 - Diện tích hình vuông.png",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2021/tht khu vực 2021",
+            "url": "media/ff255bc526b264486432516a.png",
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null
+          },
+          {
+            "name": "bài 2 - dãy số.png",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2021/tht khu vực 2021",
+            "url": "media/c0122cfd3f554dd50b39b410.png",
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null
+          },
+          {
+            "name": "bài 3 - Ghép số.png",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2021/tht khu vực 2021",
+            "url": "media/63934845a94213165046d52e.png",
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null
+          },
+          {
+            "name": "scrarrball - Bai 4.pdf",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2021/THT vòng sơ khảo",
+            "url": "media/12bcb889c725b1290c954555.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          },
+          {
+            "name": "scrcountpots- Bai 3.pdf",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2021/THT vòng sơ khảo",
+            "url": "media/dcd6f8018843a79d9e0839d0.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          },
+          {
+            "name": "scrfinddigit - Bai 5.pdf",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2021/THT vòng sơ khảo",
+            "url": "media/3eba2c622428071d37a84f79.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          },
+          {
+            "name": "scrn1digit - Bai 2.pdf",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2021/THT vòng sơ khảo",
+            "url": "media/0ed77a71710ff9db36d13040.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          },
+          {
+            "name": "scrpretable - Bai 1.pdf",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2021/THT vòng sơ khảo",
+            "url": "media/64d49a4734b07a6b8475ccf9.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "năm 2022",
+        "title": "Năm 2022",
+        "resources": [
+          {
+            "name": "hình ảnh sách.png",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2022",
+            "url": "media/f919d9d5602d0443f88fb4d9.png",
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null
+          },
+          {
+            "name": "Đề chung kết toàn quốc.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2022",
+            "url": "media/a6c5302a1a27328b8f54b60e.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "Đề khu vực miền Bắc.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2022",
+            "url": "media/d31f962eaa8ff02c9389ddab.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "Đề khu vực miền Nam.pdf",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2022",
+            "url": "media/8a8f55abf53fcbc0d2ef4e53.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          },
+          {
+            "name": "Đề khu vực miền Trung.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2022",
+            "url": "media/987600155d58ea594b2a5241.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "Đề Nghệ An.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2022",
+            "url": "media/2e31136ffe05714d29a372a8.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "Đề Sơ Khảo toàn quốc.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2022",
+            "url": "media/eba0938adc53e807748e6b5f.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "Đề thi các huyện tỉnh năm 2022.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2022",
+            "url": "media/f590220cfabcf4906b684225.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "năm 2023",
+        "title": "Năm 2023",
+        "resources": [
+          {
+            "name": "Diễn Châu  Nghệ AN.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2023",
+            "url": "media/c4ad0a74c1a5f46f796fa0ca.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "Huyện Gia Bình, tỉnh Bắc Ninh.pdf",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2023",
+            "url": "media/79b1c8263e177b1a8aa9e12f.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          },
+          {
+            "name": "KHU VỰC MIỀN BẮC & MIỀN NAM - BẢNG A.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2023",
+            "url": "media/e877de3905e79a3ac74cbf1b.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "KHU VỰC MIỀN TRUNG(1).docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2023",
+            "url": "media/05107eaab0a69c4cdb497a8a.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "KHU VỰC MIỀN TRUNG.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2023",
+            "url": "media/bd8da97934a54701620cacf0.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "THT 2023 - Đề thi thử Bảng A.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2023",
+            "url": "media/465d511e981ceeb16fdbe56a.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "TP Hà Nội 2023 - Sơ khảo.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2023",
+            "url": "media/a513e4cecc8161fb501e1150.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "Tỉnh Nghệ An, ...._.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2023",
+            "url": "media/4ce27f7afa2d1593793e5cb0.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "VÒNG CHUNG KẾT TOÀN QUỐC.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2023",
+            "url": "media/f4d6f0f6281f369a4f47cf23.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "VÒNG SƠ KHẢO TỰ DO.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2023",
+            "url": "media/eca7fc2fc893d5a406b7e364.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "Đề thi THT các quận huyện, tỉnh thành năm 2023.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2023",
+            "url": "media/e36ed7cffdd58f72dd3c16e1.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "ĐỀ TỈNH BẮC GIANG.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2023",
+            "url": "media/f8457b23af84d074a6297d91.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "năm 2024",
+        "title": "Năm 2024",
+        "resources": [
+          {
+            "name": "Bai 1 - Tách lẻ.pdf",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2024/Đề thi cấp tỉnh/Nghệ AN - Khánh Hòa",
+            "url": "media/489c696c9fb099f25141076d.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          },
+          {
+            "name": "Bài 2 - Rút thẻ.pdf",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2024/Đề thi cấp tỉnh/Nghệ AN - Khánh Hòa",
+            "url": "media/9e96cb3526113376077d65b0.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          },
+          {
+            "name": "Bài 3 - Vòng số.pdf",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2024/Đề thi cấp tỉnh/Nghệ AN - Khánh Hòa",
+            "url": "media/56742381390280cfde385c48.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          },
+          {
+            "name": "Bài 4 - Số X2.pdf",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2024/Đề thi cấp tỉnh/Nghệ AN - Khánh Hòa",
+            "url": "media/225a8a405e735805c4c054fb.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          },
+          {
+            "name": "Chia kẹo 2 - .pdf",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2024/Đề thi cấp tỉnh/Quảng Binh - Bắc Ninh - Hưng Yên",
+            "url": "media/cad94a47ff13d7f0e2585329.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          },
+          {
+            "name": "Gia Bình - Bắc Ninh.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2024/Đề thi cấp huyện",
+            "url": "media/b535bf1544950365897214a0.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "Huyện Long Hồ - Vĩnh Long.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2024/Đề thi cấp huyện",
+            "url": "media/8fa894b40aa47813b9582daf.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "Huyện Nam Đàn - tỉnh Nghệ An.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2024/Đề thi cấp huyện",
+            "url": "media/68b48bf5bac857a50c5a88c1.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "Huyện Tân yên - Bắc Giang.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2024/Đề thi cấp huyện",
+            "url": "media/f1e808f2c5c06a960651638b.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "Huyện Đông Hải - Bạc Liêu.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2024/Đề thi cấp huyện",
+            "url": "media/281571f030496f909a87271c.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "Hòa Vang - Đà Nẵng.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2024/Đề thi cấp huyện",
+            "url": "media/60aff50e0e34ec9f71a3d3ad.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "Kỳ Anh - Hà Tĩnh.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2024/Đề thi cấp huyện",
+            "url": "media/c71a686467a652178efbb3b3.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "Liên Chiểu - Đà Nẵng.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2024/Đề thi cấp huyện",
+            "url": "media/1765142dd5c6d9e57ae8545c.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "Lạng Giang - Bắc Giang.jpg",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2024/Đề thi cấp huyện",
+            "url": "media/448c5fd1820901a2132916cf.jpg",
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null
+          },
+          {
+            "name": "Ngã Bảy - Hậu Giang.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2024/Đề thi cấp huyện",
+            "url": "media/fe44d4c46d6be33d20a4be5c.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "Ngô Quyền - hải Phòng.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2024/Đề thi cấp huyện",
+            "url": "media/a06c3526a3768f6ef3cf1905.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "Núi Thành - Quảng Nam.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2024/Đề thi cấp huyện",
+            "url": "media/7f4d61794bd4caa56b79522f.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "Quận 1 - TP HCM.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2024/Đề thi cấp huyện",
+            "url": "media/a285d62b3b7a5f503a97089e.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "quận Hải Châu - Đà Nẵng.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2024/Đề thi cấp huyện",
+            "url": "media/b3580eb84be07744b327122d.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "Quận Nam Từ Liêm - Hà Nội.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2024/Đề thi cấp huyện",
+            "url": "media/880a34d13bce004c2f113ead.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "quận Thanh Khê - Đà Nẵng.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2024/Đề thi cấp huyện",
+            "url": "media/30dac6814d34e4e5111114ed.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "SƠ khảo TP HÀ NỘI.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2024/Đề thi cấp tỉnh",
+            "url": "media/5113136d0a23236a8b6fd2c7.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "Sơn Trà - Đà Nẵng.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2024/Đề thi cấp huyện",
+            "url": "media/a1ec667c9ac10578389a5287.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "Số chẵn tròn -.pdf",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2024/Đề thi cấp tỉnh/Quảng Binh - Bắc Ninh - Hưng Yên",
+            "url": "media/22f520667bc46121606c8f98.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          },
+          {
+            "name": "SỐ THỨ N.jpg",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2024/Vòng khu vực 2024",
+            "url": "media/be682ed9f8f64435d0c12a95.jpg",
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null
+          },
+          {
+            "name": "SỐ ĐẶC BIỆT.jpg",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2024/Vòng khu vực 2024",
+            "url": "media/410e1f03cbf4498fc02b22a1.jpg",
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null
+          },
+          {
+            "name": "Thuận Thành - Bắc Ninh.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2024/Đề thi cấp huyện",
+            "url": "media/0eaf962ef02009f530a49fe4.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "Thạch Hà - Hà Tĩnh.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2024/Đề thi cấp huyện",
+            "url": "media/f5e48bd0745ac4e2d7bbf4c1.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "THị xã Hồng Linh - Hà Tĩnh.jpg",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2024/Đề thi cấp huyện",
+            "url": "media/5e93077966ff7746c3ea72d6.jpg",
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null
+          },
+          {
+            "name": "Thị xã Kỳ Anh - Hà Tĩnh.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2024/Đề thi cấp huyện",
+            "url": "media/71ddb0403742c0a68197b8f6.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "Thị xã Phú Mỹ - Bà Rịa Vũng Tàu.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2024/Đề thi cấp huyện",
+            "url": "media/e93a80d525ef83cedbe2f910.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "Thị xã Thái Hòa - Nghệ An.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2024/Đề thi cấp huyện",
+            "url": "media/351aa04d1f4ce5b4b2414cba.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "Thị xã Việt Yên, Bắc Giang.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2024/Đề thi cấp huyện",
+            "url": "media/62b84031d8721fc3885e14db.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "Thời điểm đẹp - .pdf",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2024/Đề thi cấp tỉnh/Quảng Binh - Bắc Ninh - Hưng Yên",
+            "url": "media/f1eecbfa79143222fa29eaca.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          },
+          {
+            "name": "TP Bắc Giang, Tỉnh Bắc Giang.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2024/Đề thi cấp huyện",
+            "url": "media/5401b0a946bbee7ffdac46ce.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "TP Hà Tĩnh - tỉnh Hà Tĩnh.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2024/Đề thi cấp huyện",
+            "url": "media/cec9dbefc8d3953ce927055a.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "TP Hải Dương.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2024/Đề thi cấp huyện",
+            "url": "media/79fb9f0642fe5ff74d87209d.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "TP Nha Trang.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2024/Đề thi cấp huyện",
+            "url": "media/b7e35bd1f3970d15e6621890.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "TP Pleiku.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2024/Đề thi cấp huyện",
+            "url": "media/de26ef57d01b585a8bdf2c85.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "TP Sa Đéc - Đồng Tháp.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2024/Đề thi cấp huyện",
+            "url": "media/4b7e7e7d90f890a825b23dc8.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "TP VĨNH LONG.pdf",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2024/Đề thi cấp huyện",
+            "url": "media/764c4df6fbee7291303c8a9b.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          },
+          {
+            "name": "TP Vũng Tàu.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2024/Đề thi cấp huyện",
+            "url": "media/658d27f5150fa049c2c88bf1.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "TP Đà Nẵng.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2024/Đề thi cấp tỉnh",
+            "url": "media/27fd485f4be7e0192f16063e.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "Triệu Phong - Quảng Trị.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2024/Đề thi cấp huyện",
+            "url": "media/b2119df0d74b76bcae6ab992.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "TRÒ CHƠI.jpg",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2024/Vòng khu vực 2024",
+            "url": "media/bd28acc19900c364279a3b1a.jpg",
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null
+          },
+          {
+            "name": "Tuy Phong - Bình Thuận.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2024/Đề thi cấp huyện",
+            "url": "media/be25b97119d4249d05fcdcd2.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "Tỉnh Bà Rịa - Vũng Tàu.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2024/Đề thi cấp tỉnh",
+            "url": "media/9e2d358e143544abc546eca7.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "Tỉnh Bình Thuận.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2024/Đề thi cấp tỉnh",
+            "url": "media/f54cfa0b83977162d680d919.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "Tỉnh Bắc Giang.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2024/Đề thi cấp tỉnh",
+            "url": "media/90e53c00632d3072f32b6e42.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "Tỉnh Hà Tĩnh.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2024/Đề thi cấp tỉnh",
+            "url": "media/2a7bc5efa0ca87efc6053ac0.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "Tỉnh Hải Dương.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2024/Đề thi cấp tỉnh",
+            "url": "media/1c927ebbead5fede1661cfdd.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "Tỉnh Quảng Nam.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2024/Đề thi cấp tỉnh",
+            "url": "media/9faeec7bb1ca9f75fe127b33.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "Tỉnh Quảng Ninh.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2024/Đề thi cấp tỉnh",
+            "url": "media/2bc2e6debc519122c6831ed8.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "Tỉnh Quảng Trị.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2024/Đề thi cấp tỉnh",
+            "url": "media/6df6b7b3d91de6285c1a0c41.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "Tỉnh Thanh Hóa.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2024/Đề thi cấp tỉnh",
+            "url": "media/b0893aa93a773dde3568ac21.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "Tỉnh Vĩnh Long - Đề thi mẫu.jpg",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2024/Đề thi cấp tỉnh",
+            "url": "media/d966bde4fcecc2106d3121f2.jpg",
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null
+          },
+          {
+            "name": "Tỉnh Yên Bái.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2024/Đề thi cấp tỉnh",
+            "url": "media/76225178da8d38decb1c6a82.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "Tổng chẵn lẻ - .pdf",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2024/Đề thi cấp tỉnh/Quảng Binh - Bắc Ninh - Hưng Yên",
+            "url": "media/142f2675459ae9d354810134.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          },
+          {
+            "name": "Từ Sơn - Tiên Du, tỉnh Bắc Ninh.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2024/Đề thi cấp huyện",
+            "url": "media/48ab118dfd28139f030e308c.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "Vũng Liêm - Vĩnh Long.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2024/Đề thi cấp huyện",
+            "url": "media/59d65e1cb37b5279faeea57c.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "Yên Mỹ - Hưng Yên.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2024/Đề thi cấp huyện",
+            "url": "media/76e39ce43ace516b17e8cfb8.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "Yên Thế - Bắc Giang.jpg",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2024/Đề thi cấp huyện",
+            "url": "media/211dd41291394561ad0c793c.jpg",
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null
+          },
+          {
+            "name": "z5522629102843_25968ed382632d3a9126f0eb175f0b3e.jpg",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2024/Vòng sơ khảo 2024",
+            "url": "media/afbf0f8d1a2ff2e08c60f5e2.jpg",
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null
+          },
+          {
+            "name": "z5522629106764_c6dd6275d182a34363cd7490204572d0.jpg",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2024/Vòng sơ khảo 2024",
+            "url": "media/765652087e9d33c0b0bb418c.jpg",
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null
+          },
+          {
+            "name": "z5522629107357_601758d7fcd486e4dfea9230553ead6e.jpg",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2024/Vòng sơ khảo 2024",
+            "url": "media/b5f67af4de7ca654a818ea44.jpg",
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null
+          },
+          {
+            "name": "z5522629124309_cb79a8ae1a8a93539a8c795c7d1ce76c.jpg",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2024/Vòng sơ khảo 2024",
+            "url": "media/f07c453d99f3a464440167ba.jpg",
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null
+          },
+          {
+            "name": "z5522629129130_90e88b2c487753fb19c9af5d7b09170e.jpg",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2024/Vòng sơ khảo 2024",
+            "url": "media/b9963aa9ed973191ceb231b3.jpg",
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null
+          },
+          {
+            "name": "ĐẾM Ô MÀU.jpg",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2024/Vòng khu vực 2024",
+            "url": "media/96dca965d4e2cf2fcb43a358.jpg",
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null
+          },
+          {
+            "name": "ĐỒNG HỒ.jpg",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2024/Vòng khu vực 2024",
+            "url": "media/4d28c1adb165222177153ce6.jpg",
+            "label": "Ảnh",
+            "kind": "image",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "năm 2025",
+        "title": "Năm 2025",
+        "resources": [
+          {
+            "name": "A-1.pdf",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2025/KHU VỰC MIỀN BẮC + TRUNG",
+            "url": "media/bca646f8a99ee0ca6824d3b8.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          },
+          {
+            "name": "A-2.pdf",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2025/KHU VỰC MIỀN BẮC + TRUNG",
+            "url": "media/fee7760a187e45a7c6f2af36.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          },
+          {
+            "name": "A-3.pdf",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2025/KHU VỰC MIỀN BẮC + TRUNG",
+            "url": "media/0cc1df8a11ae9f14063bc941.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          },
+          {
+            "name": "A-4.pdf",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2025/KHU VỰC MIỀN BẮC + TRUNG",
+            "url": "media/f87eaf5da6b515911ac038ae.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          },
+          {
+            "name": "A-5.pdf",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2025/KHU VỰC MIỀN BẮC + TRUNG",
+            "url": "media/f571ea42943e240cdf8b76d5.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          },
+          {
+            "name": "Bà Rịa - Vũng Tàu.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2025/ĐỀ THI CẤP TỈNH",
+            "url": "media/c63c27b3df65ec2e674f2095.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "BẮC GIANG.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2025/ĐỀ THI CẤP TỈNH",
+            "url": "media/311e3d924384fe728dbcd9de.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "Chia hết cho 6 (THTA Vòng KV Nam 2025) - 5.pdf",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2025/KHU VỰC MIỀN NAM",
+            "url": "media/ce033430b5d6145367322934.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          },
+          {
+            "name": "Chợ Mới - An Giang.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2025/ĐỀ THI CẤP QUẬN_ HUYỆN",
+            "url": "media/26676eea7a6be52757b9e63e.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "Dãy số con lắc (THTA Vòng KV Nam 2025) - 3.pdf",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2025/KHU VỰC MIỀN NAM",
+            "url": "media/3cb48592f6a5945cf4454b63.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          },
+          {
+            "name": "Huyện Phú Tân - An Giang.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2025/ĐỀ THI CẤP QUẬN_ HUYỆN",
+            "url": "media/6e0cc48d58e46b0d6ee1fdef.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "Huyện Tánh Linh - Bình Thuận.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2025/ĐỀ THI CẤP QUẬN_ HUYỆN",
+            "url": "media/b5491b205762fdf042791070.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "Hòa Vang - Đà Nẵng.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2025/ĐỀ THI CẤP QUẬN_ HUYỆN",
+            "url": "media/96dfbcb567a4602553237bce.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "Hải Châu - Đà Nẵng.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2025/ĐỀ THI CẤP QUẬN_ HUYỆN",
+            "url": "media/1d42a98977e03c8707b8819a.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "Liên Chiểu - Đà Nẵng.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2025/ĐỀ THI CẤP QUẬN_ HUYỆN",
+            "url": "media/9019a7264773eaa05aa6068f.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "Lạng Giang - Bắc Giang.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2025/ĐỀ THI CẤP QUẬN_ HUYỆN",
+            "url": "media/45afbf9bc77f35b27451a569.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "Ngũ Hành Sơn - Đà Nẵng.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2025/ĐỀ THI CẤP QUẬN_ HUYỆN",
+            "url": "media/f692b46f02514a8dfaf89f6a.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "Quảng Ninh.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2025/ĐỀ THI CẤP TỈNH",
+            "url": "media/18a49e9f32dccb439bf2aef5.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "Quảng Yên - Quảng Ninh.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2025/ĐỀ THI CẤP QUẬN_ HUYỆN",
+            "url": "media/63d3c53bfdb678196aba79b7.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "Quận Sơn Trà - Đà Nẵng.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2025/ĐỀ THI CẤP QUẬN_ HUYỆN",
+            "url": "media/1894f093b3c95f7da4387bb0.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "SƠ KHẢO 2025 lần 1.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2025/SƠ KHẢO",
+            "url": "media/775510cd003b1b09f0a37669.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "SƠ KHẢO 2025 lần 2.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2025/SƠ KHẢO",
+            "url": "media/86117b816bc58569663da789.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "SƠ KHẢO 2025 LẦN 3.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2025/SƠ KHẢO",
+            "url": "media/71d153a8fff6d9da9897624a.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "Sơ khảo Hà Nội.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2025/ĐỀ THI CẤP TỈNH",
+            "url": "media/e5e965b83c7a6f8675c4398f.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "THANH HÓA.pdf",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2025/ĐỀ THI CẤP TỈNH",
+            "url": "media/036f53a6ee91c889d4e6f968.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          },
+          {
+            "name": "Thanh Khê - Đà Nẵng.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2025/ĐỀ THI CẤP QUẬN_ HUYỆN",
+            "url": "media/d116be4c213fb81cf5ca1c01.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "Thanh Xuân - Hà Nội.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2025/ĐỀ THI CẤP QUẬN_ HUYỆN",
+            "url": "media/d04b2283941fcffca71e8bb0.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "THT2025-Chung ket-Toanquoc-BangA.pdf",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2025/ĐỀ THI CHUNG KẾT",
+            "url": "media/7f99f66cde48da5740259157.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          },
+          {
+            "name": "Thuận Thành - Bắc Ninh.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2025/ĐỀ THI CẤP QUẬN_ HUYỆN",
+            "url": "media/3b9e4a3cacff7ccc316540b3.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "TP Pleiku tỉnh Gia Lai.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2025/ĐỀ THI CẤP QUẬN_ HUYỆN",
+            "url": "media/b5a637f4b8405533b4808db9.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "TP Vũng Tàu(1).docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2025/ĐỀ THI CẤP QUẬN_ HUYỆN",
+            "url": "media/c1c6cb48183fbf0708218273.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "TP Vũng Tàu.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2025/ĐỀ THI CẤP QUẬN_ HUYỆN",
+            "url": "media/4190aacea57def0f362294bd.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "TP Vị Thanh - Hậu Giang.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2025/ĐỀ THI CẤP QUẬN_ HUYỆN",
+            "url": "media/1f9b15a9a136db2530bb7024.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "TP Đà Nẵng.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2025/ĐỀ THI CẤP TỈNH",
+            "url": "media/592c38775dbb12cab78871a7.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "Tân Yên - Bắc Giang.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2025/ĐỀ THI CẤP QUẬN_ HUYỆN",
+            "url": "media/ad6f405e1a94e09d71155de1.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "Tính tổng cột (THTA Vòng KV Nam 2025) - LQDOJ_ 2.pdf",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2025/KHU VỰC MIỀN NAM",
+            "url": "media/7a125443375b37fb9dda7c2e.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          },
+          {
+            "name": "Tỉnh Hà Tĩnh.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2025/ĐỀ THI CẤP TỈNH",
+            "url": "media/ced642c622f28958c5d54228.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "Tỉnh Phú Yên.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2025/ĐỀ THI CẤP TỈNH",
+            "url": "media/a60711d2b05dcb270e691fc9.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "Tỉnh Quảng Nam.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2025/ĐỀ THI CẤP TỈNH",
+            "url": "media/07a49b3ee87366671c8b4892.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "Từ Sơn, Gia Bình, Quế Võ, TP Bắc Ninh, tỉnh Bắc Ninh.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2025/ĐỀ THI CẤP QUẬN_ HUYỆN",
+            "url": "media/f95f32afe9b7179367aa1ff2.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "Việt Yên - Bắc Giang.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2025/ĐỀ THI CẤP QUẬN_ HUYỆN",
+            "url": "media/7a0f835170116540fc0da503.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "Vũng Liêm - Vĩnh Long.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2025/ĐỀ THI CẤP QUẬN_ HUYỆN",
+            "url": "media/a38d0ed0db15e2a9dc4cf716.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "Xuân Lộc - Đồng Nai.pdf",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2025/ĐỀ THI CẤP QUẬN_ HUYỆN",
+            "url": "media/3aa8a2d8d65885f30b391437.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          },
+          {
+            "name": "Xâu (THTA Vòng KV Nam 2025) - 4.pdf",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2025/KHU VỰC MIỀN NAM",
+            "url": "media/6dd0b2d2e83726f08bc27a47.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          },
+          {
+            "name": "Đông Triều - Quảng Ninh.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2025/ĐỀ THI CẤP QUẬN_ HUYỆN",
+            "url": "media/56a994744f9afb60ef2bbf42.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "ĐỀ CHUNG KẾT.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2025/ĐỀ THI CHUNG KẾT",
+            "url": "media/14afce9a57ecdd8f2519c534.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "Đồng hồ (THTA Vòng KV Nam 2025) - LQDOJ_ 1.pdf",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2025/KHU VỰC MIỀN NAM",
+            "url": "media/d8bb8deb053191790ccb5be8.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "năm 2026",
+        "title": "Năm 2026",
+        "resources": [
+          {
+            "name": "C1.pdf",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2026/ĐỀ CẤP TỈNH_ TP/Tỉnh Nghệ An",
+            "url": "media/1026d249030d54eced828a4b.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          },
+          {
+            "name": "C2.pdf",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2026/ĐỀ CẤP TỈNH_ TP/Tỉnh Nghệ An",
+            "url": "media/917b53f4f31645b1ee16fe57.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          },
+          {
+            "name": "C3.pdf",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2026/ĐỀ CẤP TỈNH_ TP/Tỉnh Nghệ An",
+            "url": "media/76a09b618745584753fdefec.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          },
+          {
+            "name": "C4.pdf",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2026/ĐỀ CẤP TỈNH_ TP/Tỉnh Nghệ An",
+            "url": "media/f941e7a889d4ad03cb58049c.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          },
+          {
+            "name": "C5.pdf",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2026/ĐỀ CẤP TỈNH_ TP/Tỉnh Nghệ An",
+            "url": "media/24afea1adbd6a3e86c91a68b.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          },
+          {
+            "name": "Khu vực Bắc - Trung.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2026",
+            "url": "media/df1d0b6353af60639008a263.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "Ngũ Hành Sơn - Đà Nẵng.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2026/ĐỀ CẤP PHƯỜNG - XÃ",
+            "url": "media/ca0e5476265b6de8177ef806.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "Phường Hòa Khánh - Đà Nẵng.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2026/ĐỀ CẤP PHƯỜNG - XÃ",
+            "url": "media/78f0e0248506a81d7afa9a31.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "Phường Liên Chiểu - Đà Nẵng.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2026/ĐỀ CẤP PHƯỜNG - XÃ",
+            "url": "media/11a4a69d849a289c218cf258.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "Sơ khảo TP Hà Nội.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2026/ĐỀ CẤP TỈNH_ TP",
+            "url": "media/b7df8baed7abde35befcffb3.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "TP HẢI PHÒNG.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2026/ĐỀ CẤP PHƯỜNG - XÃ",
+            "url": "media/e6fbfeec602146ad5158f368.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "TP ĐÀ NẴNG.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2026/ĐỀ CẤP TỈNH_ TP",
+            "url": "media/0dd70fe22fa43bfe9a8ff1e4.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "Tỉnh Quảng Ninh.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2026/ĐỀ CẤP TỈNH_ TP",
+            "url": "media/c990f4547c9e5238565c3f4b.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "Tỉnh Thanh Hóa.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2026/ĐỀ CẤP TỈNH_ TP",
+            "url": "media/9038a07bb9f55298a3f210d1.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "Đề bảng A.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2026/Sơ khảo đợt 1",
+            "url": "media/a4eea0a80fbdb8ff47d53da2.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "ĐỀ BẢNG D1.pdf",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/Năm 2026/Sơ khảo đợt 1",
+            "url": "media/a8296bc789bede6ea9362771.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      },
+      {
+        "id": "đề thi bảng d1",
+        "title": "ĐỀ THI BẢNG D1",
+        "resources": [
+          {
+            "name": "2024 - Vòng khu vực.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/ĐỀ THI BẢNG D1",
+            "url": "media/2fbc2497f91e5824fe985e67.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "2025 - Khu vực miền Bắc.pdf",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/ĐỀ THI BẢNG D1",
+            "url": "media/fd06ab6a86dc103f228e077e.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          },
+          {
+            "name": "2025 - Khu vực miền Nam.pdf",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/ĐỀ THI BẢNG D1",
+            "url": "media/dff10106d31c9e494aa17d3e.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          },
+          {
+            "name": "2025 - Sơ Khảo Hà Nội.pdf",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/ĐỀ THI BẢNG D1",
+            "url": "media/1f84d438e2b191f010aeaad8.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          },
+          {
+            "name": "2025 - Sơ khảo đợt 1.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/ĐỀ THI BẢNG D1",
+            "url": "media/4b74d68d34763f9e84d8bdfa.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "2025 - Sơ khảo đợt 2.pdf",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/ĐỀ THI BẢNG D1",
+            "url": "media/936bf116b6a8060cdac840e4.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          },
+          {
+            "name": "2025 - TP HCM.pdf",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/ĐỀ THI BẢNG D1",
+            "url": "media/75369c198cadc9f606e057a6.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          },
+          {
+            "name": "2025 - TP Đà Nẵng.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/ĐỀ THI BẢNG D1",
+            "url": "media/431775c09352f452917f0813.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "2025 chung kết toàn quốc.pdf",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/ĐỀ THI BẢNG D1",
+            "url": "media/bb77d1d2f8a6a658a656b8d8.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          },
+          {
+            "name": "2026 - Sơ khảo Toàn quốc đợt 1 .pdf",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/ĐỀ THI BẢNG D1",
+            "url": "media/fdb032b0c9f37608a2fd6e76.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          },
+          {
+            "name": "2026 - Sơ khảo TP Hà Nội THTHN26_SK_D1.pdf",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/ĐỀ THI BẢNG D1",
+            "url": "media/bf783ee987f9b03bb71965c1.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          },
+          {
+            "name": "2026 - Sơ khảo đợt 2.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/ĐỀ THI BẢNG D1",
+            "url": "media/175c37f294b5d5ddfd8fe3aa.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "2026 - TP ĐÀ NẴNG.docx",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/ĐỀ THI BẢNG D1",
+            "url": "media/0569678c01aa6184d735dda5.docx",
+            "label": "Word",
+            "kind": "file",
+            "preview": null
+          },
+          {
+            "name": "2026-Bảng D1-KV Bắc Trung.pdf",
+            "folder": "ĐỀ THI THT BẢNG TIỂU HỌC - BẢNG A - D1/ĐỀ THI BẢNG D1",
+            "url": "media/0dd760ffc8d0d233487df0ec.pdf",
+            "label": "PDF",
+            "kind": "pdf",
+            "preview": null
+          }
+        ],
+        "legacy": false
+      }
+    ]
+  }
+]

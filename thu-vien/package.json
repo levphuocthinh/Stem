@@ -1,0 +1,12 @@
+{
+  "dependencies": {
+    "pdfjs-dist": "6.5.438",
+    "pptx-preview": "1.0.7"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  },
+  "scripts": {
+    "build:pptx": "esbuild node_modules/pptx-preview/dist/pptx-preview.es.js --bundle --format=esm --minify --outfile=pptx-player.mjs"
+  }
+}
