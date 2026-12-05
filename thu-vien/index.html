@@ -1,52 +1,171 @@
 <!doctype html>
-<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#122123"><title>Thư viện bài giảng | STEM Square</title><link rel="stylesheet" href="style.css?v=guided-source-lessons"><script type="module" src="app.js?v=guided-source-lessons"></script></head>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0f241f">
+  <title>Thư viện bài giảng | STEM Square</title>
+  <link rel="stylesheet" href="style.css?v=gg-ui-v3">
+  <script type="module" src="app.js?v=gg-codex-review"></script>
+</head>
 <body>
-<header class="top"><div class="wrap top-inner">
-<a class="brand" href="#" aria-label="STEM Square · Trang chủ"><span class="brand-logo"><img src="automate-it/assets/stem-square.png" alt="STEM Square"></span></a>
-<nav aria-label="Điều hướng chính"><a id="nav-library" href="#tai-lieu">Thư viện</a><a id="nav-class" class="nav-study" href="#hoc">Vào học</a></nav>
-</div></header>
-<main id="home">
-<section class="hero"><div class="wrap hero-inner">
-<div class="hero-copy"><p class="eyebrow">LEGO SPIKE &amp; SCRATCH</p><h1>Học STEM qua<br>từng dự án</h1><p>Từ mô hình LEGO đến trò chơi Scratch. Chọn lớp và mở bài để bắt đầu thực hành.</p>
-<div class="hero-actions"><a class="action primary" href="#hoc">Vào học</a><a class="action ghost" href="#tai-lieu">Xem thư viện</a><a id="resume" hidden></a></div></div>
-<a class="hero-visual" href="#spike-3/bai-5"><img src="automate-it/assets/robot.webp" alt="Cánh tay robot LEGO SPIKE phân loại kiện hàng"><span><strong>Automate it!</strong><small>LEGO SPIKE · Level 3</small></span></a>
-</div></section>
-<section class="wrap learning" aria-labelledby="learning-title">
-<h2 id="learning-title">Chọn nội dung học</h2>
-<div class="track-grid">
-<a class="track-card" href="#tai-lieu/spike"><div><p class="eyebrow">LEVEL 2, 3 &amp; 5</p><h3>LEGO SPIKE</h3><p>Lắp ráp, lập trình và thử mô hình robot.</p><span class="track-link">Xem giáo trình</span></div><img src="automate-it/assets/robot.webp" alt="Mô hình cánh tay LEGO SPIKE"></a>
-<a class="track-card scratch-card" href="#tai-lieu/scratch"><div><p class="eyebrow">LEVEL 1–6</p><h3>Scratch</h3><p>Lập trình trò chơi và luyện Tin học trẻ.</p><span class="track-link">Xem giáo trình</span></div><div class="scratch-art" aria-hidden="true"><b>Khi bấm cờ xanh</b><b>Di chuyển 10 bước</b><b>Phát âm thanh</b></div></a>
-</div></section></main>
-<main id="classroom" class="wrap classroom" hidden></main>
-<main id="overview" class="wrap learning overview" hidden><h1>Thư viện bài giảng</h1><nav id="overview-filters" aria-label="Lọc theo môn"></nav><div id="overview-courses"></div></main>
-<main id="library" class="wrap library" hidden><aside class="sidebar" aria-label="Danh sách Level"><a class="back-link" href="#tai-lieu">Thư viện</a><h2 id="course-nav-title">Giáo trình</h2><nav id="courses"></nav></aside>
-<section class="listing" aria-labelledby="course-title">
-<div id="class-steps"></div><div class="list-head"><div><p id="track" class="eyebrow"></p><h2 id="course-title">Đang tải học liệu…</h2><p id="count" class="muted"></p></div><label class="search">Tìm bài hoặc học liệu<input id="search" type="search" placeholder="Ví dụ: dò line, bài 5"></label></div>
-<div id="lessons"></div>
-</section></main>
-<main id="player" class="lesson-page" aria-label="Bài học" hidden>
-<header class="lesson-bar">
-  <div class="lesson-bar-inner">
-    <a id="close" class="lesson-back" href="#tai-lieu">Về danh sách bài</a>
-    <div class="lesson-bar-copy"><p id="lesson-level"></p><p id="lesson-name"></p></div>
-    <button id="enter-fullscreen" type="button">Toàn màn hình</button>
-  </div>
-</header>
-<div class="wrap player-layout">
-  <aside class="resource-panel" aria-labelledby="lesson-toc-title">
-    <h2 id="lesson-toc-title">Mục lục bài học</h2>
-    <nav id="lesson-chapters" aria-label="Các phần của bài học"></nav>
-    <p class="lesson-key"><kbd>←</kbd> <kbd>→</kbd> Chuyển slide</p>
-  </aside>
-  <section class="view-panel" aria-label="Nội dung trình chiếu">
-    <div id="stage" tabindex="-1"></div>
-    <div class="controls">
-      <button id="prev" type="button">Slide trước</button>
-      <label>Slide <select id="page"></select></label>
-      <button id="next" class="primary" type="button">Slide tiếp</button>
-      <button id="exit-fullscreen" type="button" hidden>Thoát toàn màn hình</button>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="#" aria-label="STEM Square · Trang chủ">
+        <span class="brand-logo"><img src="automate-it/assets/stem-square.png" alt="STEM Square"></span>
+      </a>
+      <nav aria-label="Điều hướng chính">
+        <a id="nav-home" href="#">Trang chủ</a>
+        <a id="nav-library" href="#tai-lieu">Thư viện</a>
+        <a id="nav-class" class="nav-study" href="#hoc">Vào học</a>
+      </nav>
     </div>
-    <progress id="lesson-progress" class="lesson-progress" aria-label="Vị trí trong bài học"></progress>
-  </section>
-</div></main>
-</body></html>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">LEGO SPIKE &amp; SCRATCH · TRUNG TÂM HỌC LIỆU</p>
+          <h1>Học STEM qua<br>từng dự án</h1>
+          <p>Từ lắp ráp mô hình robot LEGO SPIKE đến lập trình trò chơi Scratch. Chọn lớp để điểm danh hoặc tra cứu ngay bài giảng thực hành.</p>
+          <div class="hero-actions">
+            <a class="action primary" href="#hoc">Vào học &amp; Điểm danh</a>
+            <a class="action ghost" href="#tai-lieu">Khám phá thư viện</a>
+          </div>
+          <a id="resume" class="resume-card" hidden></a>
+        </div>
+        <a class="hero-visual" href="#spike-3/bai-5">
+          <span class="visual-badge">Bài học tương tác mẫu</span>
+          <img src="automate-it/assets/robot.webp" alt="Cánh tay robot LEGO SPIKE phân loại kiện hàng">
+          <span class="visual-caption">
+            <strong>Automate it! · Cánh tay phân loại kiện hàng</strong>
+            <small>LEGO SPIKE · Level 3 · Hướng dẫn lắp ráp &amp; lập trình từng bước</small>
+          </span>
+        </a>
+      </div>
+    </section>
+
+    <section class="wrap learning" aria-labelledby="learning-title">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">CHƯƠNG TRÌNH ĐÀO TẠO</p>
+          <h2 id="learning-title">Chọn lộ trình học tập</h2>
+        </div>
+        <a class="back-link" href="#tai-lieu">Xem toàn bộ danh mục →</a>
+      </div>
+      <div class="track-grid">
+        <a class="track-card" href="#tai-lieu/spike">
+          <div>
+            <p class="eyebrow">LEVEL 2, 3 &amp; 5</p>
+            <h3>LEGO SPIKE</h3>
+            <p>Lắp ráp cơ khí, kết nối cảm biến, lập trình điều khiển và thử nghiệm mô hình robot thực tế.</p>
+            <span id="spike-stat" class="track-meta">3 Level · Đầy đủ sơ đồ &amp; video</span>
+            <span class="track-link">Mở giáo trình SPIKE →</span>
+          </div>
+          <img src="automate-it/assets/robot.webp" alt="Mô hình cánh tay LEGO SPIKE">
+        </a>
+        <a class="track-card scratch-card" href="#tai-lieu/scratch">
+          <div>
+            <p class="eyebrow">LEVEL 1–6 · BOOTCAMP · ĐỀ THI</p>
+            <h3>Scratch</h3>
+            <p>Tư duy thuật toán, sáng tạo trò chơi tương tác và bồi dưỡng giải đề Tin học trẻ các cấp.</p>
+            <span id="scratch-stat" class="track-meta">8 Chuyên đề · Bài giảng &amp; bộ đề</span>
+            <span class="track-link">Mở giáo trình Scratch →</span>
+          </div>
+          <div class="scratch-art" aria-hidden="true">
+            <b>Khi bấm cờ xanh</b>
+            <b>Di chuyển 10 bước</b>
+            <b>Phát âm thanh</b>
+          </div>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <main id="classroom" class="wrap classroom" hidden></main>
+
+  <main id="overview" class="wrap learning overview" hidden>
+    <div class="overview-head">
+      <div>
+        <p class="eyebrow">DANH MỤC HỌC LIỆU</p>
+        <h1>Thư viện bài giảng</h1>
+        <p id="overview-summary" class="muted">Tra cứu theo bộ môn, cấp độ hoặc tìm nhanh tên bài học trên toàn hệ thống.</p>
+      </div>
+      <label class="search overview-search">
+        Tìm nhanh trong toàn bộ thư viện
+        <input id="overview-search" type="search" placeholder="Ví dụ: máy CNC, cân điện tử, dò line, số hoàn hảo…">
+      </label>
+    </div>
+    <nav id="overview-filters" aria-label="Lọc theo môn"></nav>
+    <div id="overview-courses"></div>
+  </main>
+
+  <main id="library" class="wrap library" hidden>
+    <aside class="sidebar" aria-label="Danh sách Level">
+      <a id="library-back" class="back-link" href="#tai-lieu">← Tất cả giáo trình</a>
+      <h2 id="course-nav-title">Giáo trình</h2>
+      <nav id="courses"></nav>
+    </aside>
+    <section class="listing" aria-labelledby="course-title">
+      <div id="class-steps"></div>
+      <div class="list-head">
+        <div>
+          <p id="track" class="eyebrow"></p>
+          <h2 id="course-title">Đang tải học liệu…</h2>
+          <p id="count" class="muted"></p>
+        </div>
+        <label class="search">
+          Tìm bài hoặc học liệu trong Level
+          <input id="search" type="search" placeholder="Ví dụ: bài 5, cảm biến, bài tập…">
+        </label>
+      </div>
+      <div id="lesson-filters" class="lesson-filters" hidden></div>
+      <div id="lessons"></div>
+    </section>
+  </main>
+
+  <main id="player" class="lesson-page" aria-label="Bài học" hidden>
+    <header class="lesson-bar">
+      <div class="lesson-bar-inner">
+        <div class="lesson-bar-nav">
+          <a class="lesson-home" href="#" aria-label="Về trang chủ STEM Square" title="Về trang chủ">Trang chủ</a>
+          <a id="close" class="lesson-back" href="#tai-lieu">← Danh sách bài</a>
+        </div>
+        <div class="lesson-bar-copy">
+          <p id="lesson-level"></p>
+          <p id="lesson-name"></p>
+        </div>
+        <div class="lesson-bar-actions">
+          <a id="prev-lesson" class="lesson-adjacent" href="#" hidden>‹ Bài trước</a>
+          <a id="next-lesson" class="lesson-adjacent" href="#" hidden>Bài tiếp ›</a>
+          <button id="enter-fullscreen" type="button" title="Phím tắt: F">Toàn màn hình</button>
+        </div>
+      </div>
+    </header>
+    <div class="wrap player-layout">
+      <aside class="resource-panel" aria-labelledby="lesson-toc-title">
+        <h2 id="lesson-toc-title">Mục lục bài học</h2>
+        <nav id="lesson-chapters" aria-label="Các phần của bài học"></nav>
+        <p class="lesson-key"><kbd>←</kbd> <kbd>→</kbd> Chuyển slide · <kbd>F</kbd> Phóng to</p>
+      </aside>
+      <section class="view-panel" aria-label="Nội dung trình chiếu">
+        <div id="stage" tabindex="-1"></div>
+        <div class="controls">
+          <div class="controls-left">
+            <button id="prev" type="button">← Slide trước</button>
+            <span id="slide-counter" class="slide-counter" aria-live="polite"></span>
+          </div>
+          <label class="slide-picker">Chuyển tới <select id="page" aria-label="Chọn slide"></select></label>
+          <div class="controls-right">
+            <button id="next" class="primary" type="button">Slide tiếp →</button>
+            <a id="finish-next-lesson" class="action primary next-lesson-cta" href="#" hidden>Qua bài tiếp theo →</a>
+            <button id="exit-fullscreen" type="button" hidden>Thoát toàn màn hình</button>
+          </div>
+        </div>
+        <progress id="lesson-progress" class="lesson-progress" aria-label="Vị trí trong bài học"></progress>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
