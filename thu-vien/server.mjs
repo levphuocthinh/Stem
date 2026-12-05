@@ -13,14 +13,14 @@ const mime = {
   '.wasm': 'application/wasm',
 };
 const routes = [
-  /^(?:index\.html|app\.js|guided-lessons\.js|pptx-player\.mjs|style\.css|catalog\.json|products\.json)$/,
+  /^(?:index\.html|app\.js|guided-lessons\.js|pptx-player\.mjs|style\.css|catalog\.json|products\.json|slide-counts\.json)$/,
   /^products\/(?:spike|scratch)-\d+-bai-\d+\.(?:jpg|png|webp)$/, 
   /^media\/[a-f0-9]{24}(?:-preview)?\.[a-z0-9]{1,12}$/,
-  /^automate-it\/(?:index\.html|lesson\.js|style\.css|assets\/[\w-]+\.[a-zA-Z0-9]+)$/,
+  /^automate-it\/(?:index\.html|lesson(?:-data)?\.js|style\.css|assets\/[\w-]+\.[a-zA-Z0-9]+)$/,
   /^node_modules\/pdfjs-dist\/(?:legacy\/build\/pdf(?:\.worker)?\.mjs|(?:cmaps|standard_fonts|wasm)\/[\w.-]+)$/,
   /^node_modules\/pptx-preview\/dist\/pptx-preview\.es\.js$/,
 ];
-const port = Number(process.env.STEM_LIBRARY_PORT || 8766);
+const port = Number(process.env.STEM_LIBRARY_PORT || process.env.PORT || 8766);
 
 createServer(async (request, response) => {
   if (request.method !== 'GET' && request.method !== 'HEAD') {
@@ -71,5 +71,3 @@ createServer(async (request, response) => {
   response.once('close', () => stream.destroy());
   stream.pipe(response);
 }).listen(port, '0.0.0.0', () => console.log('Thu vien STEM: http://localhost:' + port + '/'));
-
-

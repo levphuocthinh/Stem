@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#122123"><title>Thư viện bài giảng | STEM Square</title><link rel="stylesheet" href="style.css?v=classroom-redesign"><script type="module" src="app.js?v=classroom-redesign"></script></head>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#122123"><title>Thư viện bài giảng | STEM Square</title><link rel="stylesheet" href="style.css?v=unified-player"><script type="module" src="app.js?v=unified-player"></script></head>
 <body>
 <header class="top"><div class="wrap top-inner">
 <a class="brand" href="#" aria-label="STEM Square · Trang chủ"><span class="brand-logo"><img src="automate-it/assets/stem-square.png" alt="STEM Square"></span></a>
@@ -24,22 +24,29 @@
 <div id="class-steps"></div><div class="list-head"><div><p id="track" class="eyebrow"></p><h2 id="course-title">Đang tải học liệu…</h2><p id="count" class="muted"></p></div><label class="search">Tìm bài hoặc học liệu<input id="search" type="search" placeholder="Ví dụ: dò line, bài 5"></label></div>
 <div id="lessons"></div>
 </section></main>
-<main id="player" class="wrap lesson-page" aria-label="Bài học" hidden>
-<a id="close" class="back-link lesson-back" href="#tai-lieu">Về danh sách bài</a><div class="player-layout">
-<aside class="resource-panel" aria-label="Mục lục bài học">
-
-<h2>Mục lục bài học</h2>
-<button id="intro" class="lesson-nav" type="button">Khởi động</button>
-<button id="lesson-slides" class="lesson-nav" type="button">Nội dung bài học</button>
-<div id="legacy-chapters" hidden></div><div id="guided-chapters" hidden></div>
-<button id="lesson-product" class="lesson-nav" type="button" hidden>Sản phẩm hoàn thành</button>
-<details id="materials"><summary>Học liệu và tệp gốc</summary><label for="resource">Học liệu của bài</label><select id="resource"></select><div id="resource-links"></div></details>
-<p class="lesson-key">Dùng phím ← → để chuyển slide</p>
-</aside>
-<section class="view-panel" aria-label="Nội dung trình chiếu">
-<div id="stage" tabindex="-1"></div>
-<div class="controls"><button id="prev" type="button">Slide trước</button><label id="page-label">Slide <input id="page" type="number" min="1" value="1"> <span id="total"></span></label><button id="next" type="button">Slide tiếp</button><button id="fullscreen" type="button">Toàn màn hình</button></div>
-<progress id="lesson-progress" class="lesson-progress" aria-label="Tiến độ bài học" hidden></progress>
-</section>
-</div></main></body></html>
-
+<main id="player" class="lesson-page" aria-label="Bài học" hidden>
+<header class="lesson-bar">
+  <div class="lesson-bar-inner">
+    <a id="close" class="lesson-back" href="#tai-lieu">Về danh sách bài</a>
+    <div class="lesson-bar-copy"><p id="lesson-level"></p><p id="lesson-name"></p></div>
+    <button id="enter-fullscreen" type="button">Toàn màn hình</button>
+  </div>
+</header>
+<div class="wrap player-layout">
+  <aside class="resource-panel" aria-labelledby="lesson-toc-title">
+    <h2 id="lesson-toc-title">Mục lục bài học</h2>
+    <nav id="lesson-chapters" aria-label="Các phần của bài học"></nav>
+    <p class="lesson-key"><kbd>←</kbd> <kbd>→</kbd> Chuyển slide</p>
+  </aside>
+  <section class="view-panel" aria-label="Nội dung trình chiếu">
+    <div id="stage" tabindex="-1"></div>
+    <div class="controls">
+      <button id="prev" type="button">Slide trước</button>
+      <label>Slide <select id="page"></select></label>
+      <button id="next" class="primary" type="button">Slide tiếp</button>
+      <button id="exit-fullscreen" type="button" hidden>Thoát toàn màn hình</button>
+    </div>
+    <progress id="lesson-progress" class="lesson-progress" aria-label="Vị trí trong bài học"></progress>
+  </section>
+</div></main>
+</body></html>

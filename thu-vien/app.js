@@ -1,12 +1,13 @@
 import {guidedLessons} from './guided-lessons.js';
+import {slides as automateSlides, chapters as automateChapters} from './automate-it/lesson-data.js';
 
 const byId = id => document.getElementById(id);
 const search = byId('search');
 const player = byId('player');
 const stage = byId('stage');
 const view = stage.parentElement;
-const selector = byId('resource');
-const full = byId('fullscreen');
+const full = byId('enter-fullscreen');
+const exitFull = byId('exit-fullscreen');
 const pageInput = byId('page');
 const prev = byId('prev');
 const next = byId('next');
@@ -233,91 +234,164 @@ function productImage() {
   return products[activeCourse.id + '/' + activeLesson.id];
 }
 
-const automateChapters = [
-  ['Lắp đế và Hub', 3], ['Lắp tay gắp và cảm biến', 25], ['Lắp hai kiện hàng', 86],
-  ['Lập trình SPIKE', 91], ['Video và chạy thử', 95], ['Tài liệu gốc', 97],
-];
-let startResource = '';
-let lessonSlides = null;
-let legacySlide = 2;
-let legacyChapter = '';
+let sectionIndex = 0;
+let position = 1;
+let sections = [];
+let slideCounts = {};
 
-function renderLegacyChapters(lesson) {
-  const list = byId('legacy-chapters');
-  list.hidden = !lesson.legacy;
-  list.replaceChildren();
-  if (!lesson.legacy) return;
-  for (const [name, slide] of automateChapters) {
-    const button = element('button', name, 'lesson-nav');
-    button.type = 'button';
-    button.id = 'chapter-' + slide;
-    button.onclick = () => {
-      selector.value = 'legacy';
-      legacySlide = slide;
-      legacyChapter = button.id;
-      showResource();
-    };
-    list.append(button);
+const presentationFile = file => file.kind === 'pdf' || file.preview || file.label === 'PowerPoint';
+const documentUrl = file => file.preview || file.url;
+const isPrint = file => /(?:^|[._ -])print(?:[._ -]|$)/i.test(file.name);
+
+function sourceSection(file, name = file.name) {
+  const type = presentationFile(file) ? 'document' : file.kind;
+  return {type, name, file, count: type === 'document' ? slideCounts[documentUrl(file)] || 1 : 1};
+}
+
+function buildSections(lesson) {
+  if (lesson.legacy) {
+    return automateChapters.map((chapter, index) => {
+      const end = automateChapters[index + 1]?.start ?? automateSlides.length;
+      return {type: 'automate', name: chapter.title, slides: automateSlides.slice(chapter.start, end), offset: chapter.start, count: end - chapter.start};
+    });
   }
-}
-function openLesson(lesson) {
-  activeLesson = lesson;
-  renderLegacyChapters(lesson);
-  try { localStorage.setItem('stem-last-lesson', JSON.stringify({course: activeCourse.id, lesson: lesson.id})); } catch {}
-  selector.replaceChildren();
-  const placeholder = new Option('Chọn tài liệu', '');
-  placeholder.disabled = true;
-  selector.add(placeholder);
-  const slides = guidedLessons[activeCourse.id + '/' + lesson.id];
-  if (slides) selector.add(new Option('Bài giảng trên web · ' + slides.length + ' slide', 'guided'));
-  if (lesson.legacy) selector.add(new Option('Trình chiếu Automate it! · 97 slide', 'legacy'));
-  if (productImage()) selector.add(new Option('Sản phẩm hoàn thành', 'product'));
-  lesson.resources.forEach((file, index) => selector.add(new Option(file.name, index)));
-  const preferred = lesson.resources.findIndex(file => file.kind === 'pdf' || file.label === 'PowerPoint');
-  renderGuidedChapters(slides);
-  startResource = slides ? 'guided' : lesson.legacy ? 'legacy' : String(preferred < 0 ? 0 : preferred);
-  byId('lesson-product').hidden = !productImage();
-  showCover();
-}
-
-function renderGuidedChapters(slides) {
-  const group = byId('guided-chapters');
-  group.hidden = !slides;
-  group.replaceChildren();
-  byId('lesson-slides').hidden = !!slides || activeLesson.legacy;
-  if (!slides) return;
-  const labels = ['Mục tiêu', 'Ví dụ thực tế', 'Thực hành', 'Lập trình', 'Kiểm tra kết quả'];
-  slides.forEach((slide, index) => {
-    const button = element('button', labels[index] || slide.title, 'lesson-nav');
-    button.type = 'button';
-    button.id = 'guided-' + (index + 1);
-    button.onclick = () => {
-      if (!lessonSlides) {
-        selector.value = 'guided';
-        showResource();
-      }
-      changePage(index + 1);
-      stage.focus({preventScroll:true});
-    };
-    group.append(button);
+  const result = [{type: 'cover', name: 'Khởi động', count: 1}];
+  const guided = guidedLessons[lessonKey(lesson)];
+  if (guided) {
+    const names = ['Mục tiêu', 'Ví dụ thực tế', 'Thực hành', 'Lập trình', 'Kiểm tra kết quả'];
+    guided.forEach((slide, index) => result.push({type: 'guided', name: names[index] || slide.title, slide, count: 1}));
+  }
+  const documents = lesson.resources.filter(presentationFile);
+  const complete = documents.filter(file => !isPrint(file));
+  const preferred = complete.length ? complete : documents;
+  preferred.forEach((file, index) => {
+    const label = preferred.length === 1
+      ? guided ? 'Bản trình chiếu gốc' : 'Nội dung bài học'
+      : file.name.replace(/(?:\.pptx)?\.(?:pdf|pptx)$/i, '');
+    result.push(sourceSection(file, label));
   });
+  for (const file of lesson.resources.filter(file => file.kind === 'video')) {
+    result.push(sourceSection(file, 'Video · ' + file.name));
+  }
+  const product = productImage();
+  if (product) {
+    result.push(sourceSection({url: product, name: 'Sản phẩm hoàn thành', kind: 'image'}));
+  } else if (!preferred.length && !guided) {
+    for (const file of lesson.resources.filter(file => file.kind === 'image')) result.push(sourceSection(file));
+  }
+  result.push({type: 'resources', name: 'Tài liệu gốc', count: 1});
+  return result;
 }
 
-function selectChapter(active) {
-  for (const button of player.querySelectorAll('.lesson-nav')) {
-    if (button.id === active) button.setAttribute('aria-current', 'step');
+function offsetFor(index) {
+  return sections.slice(0, index).reduce((sum, section) => sum + section.count, 0);
+}
+
+function slideTitle(section, within) {
+  if (section.type === 'automate') return section.slides[within - 1].title;
+  if (section.type === 'guided') return section.slide.title;
+  if (section.type === 'cover') return displayLessonTitle(activeLesson);
+  if (section.count > 1) return section.name + ' · Trang ' + within;
+  return section.name;
+}
+
+function renderTimeline() {
+  const toc = byId('lesson-chapters');
+  const options = document.createDocumentFragment();
+  toc.replaceChildren();
+  let number = 1;
+  const total = offsetFor(sections.length);
+  sections.forEach((section, index) => {
+    const first = number;
+    const button = element('button', '', 'lesson-nav');
+    button.type = 'button';
+    button.dataset.section = index;
+    button.append(element('span', String(index + 1).padStart(2, '0'), 'chapter-index'), element('span', section.name));
+    button.onclick = () => goToSlide(first, true);
+    toc.append(button);
+    for (let within = 1; within <= section.count; within++, number++) {
+      options.append(new Option(number + ' / ' + total + ' · ' + slideTitle(section, within), number));
+    }
+  });
+  pageInput.replaceChildren(options);
+  syncTimeline();
+}
+
+function syncTimeline() {
+  const total = offsetFor(sections.length);
+  for (const button of byId('lesson-chapters').children) {
+    if (Number(button.dataset.section) === sectionIndex) button.setAttribute('aria-current', 'step');
     else button.removeAttribute('aria-current');
   }
+  pageInput.value = position;
+  const progress = byId('lesson-progress');
+  progress.max = Math.max(1, total);
+  progress.value = position;
+  prev.disabled = position <= 1;
+  next.disabled = position >= total;
 }
 
-function startLesson() {
-  legacySlide = 2;
-  legacyChapter = '';
-  selector.value = startResource;
-  showResource();
-  stage.focus({preventScroll:true});
+function openLesson(lesson) {
+  activeLesson = lesson;
+  try { localStorage.setItem('stem-last-lesson', JSON.stringify({course: activeCourse.id, lesson: lesson.id})); } catch {}
+  byId('lesson-level').textContent = trackName(activeCourse.track) + ' · ' + activeCourse.title;
+  byId('lesson-name').textContent = lesson.title;
+  sections = buildSections(lesson);
+  sectionIndex = -1;
+  position = 1;
+  renderTimeline();
+  goToSlide(1);
 }
 
+function setDocumentCount(count) {
+  const section = sections[sectionIndex];
+  if (!count || section.count === count) return;
+  section.count = count;
+  slideCounts[documentUrl(section.file)] = count;
+  page = Math.min(page, count);
+  position = offsetFor(sectionIndex) + page;
+  renderTimeline();
+}
+
+function goToSlide(value, focus = false) {
+  const target = Math.min(offsetFor(sections.length), Math.max(1, Math.trunc(Number(value) || 1)));
+  let index = 0;
+  let within = target;
+  while (index < sections.length - 1 && within > sections[index].count) within -= sections[index++].count;
+  const section = sections[index];
+  const changed = sectionIndex !== index;
+  if (changed) resetPlayer();
+  sectionIndex = index;
+  position = target;
+  page = within;
+  syncTimeline();
+  if (section.type === 'document') {
+    if (currentPdf) drawPdf().catch(console.error);
+    else if (currentPpt) drawPpt();
+    else if (changed) loadDocument(section.file);
+  } else {
+    stage.replaceChildren();
+    stage.scrollTop = 0;
+    switch (section.type) {
+      case 'cover': showCover(); break;
+      case 'guided': renderGuidedSlide(section.slide, section.name); break;
+      case 'automate': renderAutomate(section); break;
+      case 'image':
+      case 'video': renderMedia(section); break;
+      case 'resources': renderResources(); break;
+    }
+  }
+  if (focus) stage.focus({preventScroll:true});
+}
+
+function renderAutomate(section) {
+  if (section.offset === 0 && page === 1) {
+    showCover();
+    return;
+  }
+  // This HTML is the same authored and bundled lesson content used on the standalone page.
+  stage.innerHTML = section.slides[page - 1].body;
+}
 function displayLessonTitle(lesson) {
   const vietnameseTitles = {
     'bai-7': 'Tìm kiếm ký tự', 'bai-9': 'Số hoàn hảo', 'bai-10': 'Tra cứu điểm',
@@ -335,11 +409,6 @@ function makeSubjectArt() {
 }
 
 function showCover() {
-  resetPlayer();
-  selectChapter('intro');
-  selector.value = '';
-  byId('resource-links').replaceChildren();
-  byId('materials').open = false;
   const cover = element('article', '', 'lesson-cover');
   const copy = element('div', '', 'lesson-cover-copy');
   const logo = element('img', '', 'lesson-logo');
@@ -349,9 +418,9 @@ function showCover() {
   title.id = 'player-title';
   const number = activeLesson.title.match(/^Bài \d+(?= · |$)/)?.[0];
   const kicker = [activeCourse.track, activeCourse.title, number].filter(Boolean).join(' · ');
-  const description = activeLesson.legacy ? 'Lắp và lập trình cánh tay robot để nhận biết màu và phân loại kiện hàng.' : '';
+  const description = activeLesson.legacy ? 'Lắp và lập trình cánh tay robot để nhận biết màu và phân loại kiện hàng.' : guidedLessons[lessonKey(activeLesson)]?.[0]?.lead;
   const button = element('button', 'Bắt đầu bài học', 'primary');
-  button.onclick = startLesson;
+  button.onclick = () => goToSlide(2, true);
   copy.append(logo, element('p', kicker, 'eyebrow'), title);
   if (description) copy.append(element('p', description, 'cover-description'));
   copy.append(button);
@@ -370,9 +439,6 @@ function showCover() {
   }
   cover.append(illustration);
   stage.append(cover);
-  prev.hidden = true;
-  next.hidden = false;
-  next.disabled = false;
 }
 function resetPlayer() {
   loadVersion++;
@@ -382,23 +448,7 @@ function resetPlayer() {
   if (currentPpt) currentPpt.destroy?.();
   currentPdf = null;
   currentPpt = null;
-  lessonSlides = null;
-  page = 1;
   stage.replaceChildren();
-  setPages(0);
-}
-
-function setPages(count) {
-  byId('page-label').hidden = prev.hidden = next.hidden = !count;
-  pageInput.max = count;
-  pageInput.value = page;
-  byId('total').textContent = '/ ' + count;
-  const progress = byId('lesson-progress');
-  progress.hidden = !count;
-  progress.max = Math.max(1, count);
-  progress.value = count ? page : 0;
-  prev.disabled = page <= 1;
-  next.disabled = page >= count;
 }
 
 let pdfLibrary;
@@ -422,7 +472,7 @@ async function loadPdf(url, version) {
 async function drawPdf() {
   const version = ++renderVersion;
   const doc = currentPdf;
-  setPages(doc.numPages);
+  setDocumentCount(doc.numPages);
   const slide = await doc.getPage(page);
   if (version !== renderVersion) return;
   const original = slide.getViewport({scale: 1});
@@ -440,15 +490,13 @@ async function drawPdf() {
   if (version === renderVersion) stage.replaceChildren(canvas);
 }
 
-function renderGuidedSlide() {
-  selectChapter('guided-' + page);
-  const slide = lessonSlides[page - 1];
+function renderGuidedSlide(slide, chapter) {
   const article = element('article', '', 'guided-slide');
   const head = element('header', '', 'guided-head');
   const logo = element('img');
   logo.src = 'automate-it/assets/stem-square.png';
   logo.alt = 'STEM Square';
-  head.append(logo, element('p', activeLesson.title, 'eyebrow'));
+  head.append(logo, element('p', chapter, 'eyebrow'));
   article.append(head, element('h2', slide.title));
   if (slide.lead) article.append(element('p', slide.lead, 'guided-lead'));
   if (slide.steps) {
@@ -460,7 +508,7 @@ function renderGuidedSlide() {
   if (slide.image) {
     const image = element('img', '', 'guided-image');
     image.src = slide.image;
-    image.alt = page === 1 ? 'Mô hình ' + activeLesson.title : 'Ảnh khối lệnh trong học liệu STEM Square';
+    image.alt = chapter === 'Lập trình' ? 'Ảnh khối lệnh trong học liệu STEM Square' : 'Mô hình ' + activeLesson.title;
     article.append(action('', slide.image));
     article.lastElementChild.append(image);
     article.lastElementChild.className = 'guided-image-link';
@@ -480,92 +528,76 @@ function renderGuidedSlide() {
   }
   stage.replaceChildren(article);
   stage.scrollTop = 0;
-  setPages(lessonSlides.length);
 }
 
-async function showResource() {
-  resetPlayer();
-  selectChapter(selector.value === 'product' ? 'lesson-product' : selector.value === 'legacy' && legacyChapter ? legacyChapter : 'lesson-slides');
-  if (selector.value !== 'guided' && selector.value !== 'legacy') byId('materials').open = true;
+async function loadDocument(file) {
   const version = loadVersion;
-  const links = byId('resource-links');
-  links.replaceChildren();
-  if (selector.value === 'guided') {
-    lessonSlides = guidedLessons[activeCourse.id + '/' + activeLesson.id];
-    renderGuidedSlide();
-    return;
-  }
-  if (selector.value === 'legacy') {
-    const frame = element('iframe');
-    frame.src = 'automate-it/?embed=1#slide-' + legacySlide;
-    frame.title = 'Automate it!';
-    frame.allowFullscreen = true;
-    stage.append(frame);
-    links.append(action('Mở bài trong tab riêng', 'automate-it/'));
-    return;
-  }
-  if (selector.value === 'product') {
-    const image = element('img');
-    image.src = products[activeCourse.id + '/' + activeLesson.id];
-    image.alt = 'Sản phẩm hoàn thành: ' + activeLesson.title;
-    stage.append(image);
-    links.append(action('Mở ảnh trong tab riêng', image.src));
-    return;
-  }
-  const file = activeLesson.resources[Number(selector.value)];
-  links.append(action('Tải tệp gốc', file.url, file.name));
-  if (file.kind === 'pdf' || file.preview || file.kind === 'video' || file.kind === 'image') {
-    links.append(action('Mở trực tiếp', file.preview || file.url));
-  }
-  if (file.kind === 'pdf' || file.preview || file.label === 'PowerPoint') {
-    stage.append(element('p', 'Đang mở bản trình chiếu…'));
-    try {
-      if (file.kind === 'pdf' || file.preview) await loadPdf(file.preview || file.url, version);
-      else await loadPpt(file.url, version);
-    } catch (error) {
-      if (version === loadVersion) {
-        stage.replaceChildren(element('p', 'Không hiển thị được học liệu này. Bạn có thể tải tệp gốc để mở.'));
-        console.error(error);
-      }
+  stage.append(element('p', 'Đang mở bản trình chiếu…'));
+  try {
+    if (file.kind === 'pdf' || file.preview) await loadPdf(documentUrl(file), version);
+    else await loadPpt(file.url, version);
+  } catch (error) {
+    if (version === loadVersion) {
+      const article = element('article', '', 'resource-slide');
+      article.append(element('h1', 'Không mở được bản trình chiếu'), action('Tải tệp gốc', file.url, file.name));
+      stage.replaceChildren(article);
+      console.error(error);
     }
-  } else if (file.kind === 'image') {
+  }
+}
+
+function renderMedia(section) {
+  const {file, type} = section;
+  const article = element('article', '', 'resource-slide media-slide');
+  article.append(element('h1', section.name));
+  if (type === 'image') {
     const image = element('img');
     image.src = file.url;
     image.alt = file.name;
-    stage.append(image);
-  } else if (file.kind === 'video') {
+    article.append(image);
+  } else {
     const video = element('video');
     video.controls = true;
     video.playsInline = true;
+    video.preload = 'metadata';
     video.src = file.url;
-    video.onError = () => stage.replaceChildren(element('p', 'Trình duyệt không phát được video này. Hãy tải tệp gốc để mở.'));
-    stage.append(video);
-  } else {
-    stage.append(element('p', 'Tải tệp gốc để mở học liệu này bằng ứng dụng phù hợp.'));
+    article.append(video);
   }
+  article.append(action(type === 'video' ? 'Mở video trong tab riêng' : 'Mở ảnh gốc', file.url));
+  stage.append(article);
 }
 
-function changePage(value) {
-  const total = lessonSlides?.length || currentPdf?.numPages || currentPpt?.slideCount;
-  if (!total) { if (value > 1 && stage.querySelector('.lesson-cover')) startLesson(); return; }
-  page = Math.min(total, Math.max(1, Math.trunc(Number(value) || 1)));
-  if (lessonSlides) renderGuidedSlide();
-  else if (currentPdf) drawPdf().catch(console.error);
-  else drawPpt();
+function renderResources() {
+  const article = element('article', '', 'resource-slide');
+  const number = activeLesson.title.match(/^Bài \d+(?= · |$)/)?.[0];
+  article.append(element('p', 'Tài liệu gốc', 'eyebrow'), element('h1', number ? 'Tài liệu của ' + number : 'Tài liệu của bài học'));
+  const files = element('div', '', 'resource-grid');
+  for (const file of activeLesson.resources) {
+    const printable = isPrint(file);
+    const link = action('', file.url, file.kind === 'file' || file.label === 'PowerPoint' ? file.name : undefined);
+    link.classList.add('resource-file');
+    link.append(element('span', [file.label, printable ? 'Bản in' : '', slideCounts[documentUrl(file)] ? slideCounts[documentUrl(file)] + ' trang' : ''].filter(Boolean).join(' · '), 'resource-type'));
+    link.append(element('strong', file.name));
+    files.append(link);
+  }
+  article.append(files);
+  stage.append(article);
 }
-
 function syncFullscreen() {
   const active = document.fullscreenElement === view || view.classList.contains('expanded');
-  full.textContent = active ? 'Thoát toàn màn hình' : 'Toàn màn hình';
+  exitFull.hidden = !active;
 }
 
 full.onclick = async () => {
-  if (document.fullscreenElement === view) await document.exitFullscreen();
-  else if (view.classList.contains('expanded')) view.classList.remove('expanded');
-  else {
-    try { await view.requestFullscreen(); } catch { view.classList.add('expanded'); }
-  }
+  try { await view.requestFullscreen(); } catch { view.classList.add('expanded'); }
   syncFullscreen();
+  stage.focus({preventScroll:true});
+};
+exitFull.onclick = async () => {
+  if (document.fullscreenElement === view) await document.exitFullscreen();
+  view.classList.remove('expanded');
+  syncFullscreen();
+  full.focus({preventScroll:true});
 };
 document.addEventListener('fullscreenchange', syncFullscreen);
 new ResizeObserver(() => {
@@ -582,29 +614,19 @@ player.addEventListener('keydown', event => {
   if (event.altKey || event.ctrlKey || event.metaKey || event.target.closest('input,select,video,iframe')) return;
   if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
     event.preventDefault();
-    changePage(page + (event.key === 'ArrowLeft' ? -1 : 1));
+    goToSlide(position + (event.key === 'ArrowLeft' ? -1 : 1), true);
   }
 });
-byId('intro').onclick = showCover;
-byId('lesson-slides').onclick = startLesson;
-byId('lesson-product').onclick = () => {
-  selector.value = 'product';
-  showResource();
-};
-selector.onchange = () => {
-  legacySlide = 2;
-  legacyChapter = '';
-  showResource();
-};
-prev.onclick = () => changePage(page - 1);
-next.onclick = () => changePage(page + 1);
-pageInput.onchange = () => changePage(pageInput.value);
+prev.onclick = () => goToSlide(position - 1, true);
+next.onclick = () => goToSlide(position + 1, true);
+pageInput.onchange = () => goToSlide(pageInput.value, true);
 search.oninput = renderLessons;
 try {
   const response = await fetch('catalog.json');
   if (!response.ok) throw new Error('Không tải được danh mục');
   courses = await response.json();
   products = await fetch('products.json').then(file => file.ok ? file.json() : {}).catch(() => ({}));
+  slideCounts = await fetch('slide-counts.json').then(file => file.ok ? file.json() : {}).catch(() => ({}));
   window.addEventListener('hashchange', route);
   route();
 } catch (error) {
@@ -638,7 +660,7 @@ async function loadPpt(url, version) {
 function drawPpt() {
   const preview = currentPpt;
   if (!preview) return;
-  setPages(preview.slideCount);
+  setDocumentCount(preview.slideCount);
   try {
     if (preview.currentIndex !== page - 1) preview.renderSingleSlide(page - 1);
     const wrapper = preview.wrapper;
