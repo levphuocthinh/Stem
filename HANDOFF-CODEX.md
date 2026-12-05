@@ -26,6 +26,13 @@ Thêm 5 slide hướng dẫn cho mỗi bài trong 8 bài SPIKE chưa có PDF ho�
 
 ## Phối hợp với các nhánh sau
 
+### Ca tích hợp GG
+
+- Đã đọc `HANDOFF-GG.md` tại commit `1243f82` và review diff với `origin/main`. Commit GG có trong workspace; tại thời điểm tích hợp GitHub chưa có ref `origin/GG`.
+- Tích hợp nguyên lịch sử GG vào CODEX. Dữ liệu `thu-vien/guided-lessons.js` giữ nguyên; GG bổ sung giao diện tương phản, tìm toàn thư viện, tiếp tục theo số slide, xử lý lỗi phát MP4 và tên tải đúng theo tài nguyên.
+- Sửa trên CODEX trường hợp mở cùng bài với ngữ cảnh lớp khác để tiêu đề và liên kết bài trước/sau cập nhật. Đã kiểm tra chuyển URL bài 12 sang lớp G2, slide code, mở Word, tìm `can dien tu` và endpoint `/healthz` trên máy.
+- Mỗi ca đọc bàn giao và review nhánh đối tác trước khi tích hợp trên nhánh của mình. Mở PR để chủ dự án duyệt. Chỉ sau khi được chủ dự án đồng ý mới merge `main` và xác minh Render.
+
 1. Trước khi bắt đầu, chạy `git fetch origin`. Đọc file bàn giao ở nhánh liên quan và xem `git log --oneline origin/main..origin/TEN_NHANH` cùng `git diff origin/main...origin/TEN_NHANH`.
 2. Làm trong nhánh của người phụ trách. Mỗi phần việc ghi lại mục tiêu, tệp đã sửa, nguồn học liệu, cách kiểm tra và phần còn thiếu vào file bàn giao của nhánh. Codex cập nhật file này trên nhánh `CODEX`.
 3. Khi phối hợp, dùng commit hoặc PR để trao đổi thay đổi. Đọc diff và ghi rõ mục nào đã áp dụng, mục nào còn cần đối chiếu, đặc biệt khi có hai nhánh cùng sửa một bài.

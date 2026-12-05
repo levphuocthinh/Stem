@@ -613,6 +613,7 @@ function route() {
   }
 
   const classId = params.get('lop');
+  const previousClass = selectedClass;
   selectedClass = classGroups.find(group => group.id === classId && group.course === course.id) || null;
   if (selectedClass) setSavedClass(selectedClass.id);
   else syncClassNavLabel();
@@ -627,7 +628,7 @@ function route() {
     byId('close').href = '#' + course.id + classQuery();
     byId('close').textContent = selectedClass ? '← Bài lớp ' + selectedClass.id.toUpperCase() : '← Danh sách bài';
     const requestedSlide = Number(params.get('slide')) || 1;
-    if (activeLesson !== lesson) openLesson(lesson, requestedSlide);
+    if (activeLesson !== lesson || selectedClass !== previousClass) openLesson(lesson, requestedSlide);
     else if (params.has('slide')) goToSlide(requestedSlide);
     return;
   }
