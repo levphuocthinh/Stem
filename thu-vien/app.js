@@ -530,6 +530,15 @@ function renderGuidedSlide(slide, chapter) {
     video.referrerPolicy = 'strict-origin-when-cross-origin';
     article.append(video, action(slide.credit + ' · Mở trên YouTube', 'https://www.youtube.com/watch?v=' + slide.youtube));
   }
+  if (slide.video) {
+    const video = element('video', '', 'guided-video');
+    video.controls = true;
+    video.playsInline = true;
+    video.preload = 'metadata';
+    video.src = slide.video;
+    video.setAttribute('aria-label', slide.credit || slide.title);
+    article.append(video, action(slide.credit || 'Mở video gốc', slide.video));
+  }
   if (slide.links) {
     const links = element('div', '', 'guided-links');
     for (const [label, href] of slide.links) links.append(action(label, href, href.endsWith('.llsp3') ? 'Broken-CNC.llsp3' : undefined));
